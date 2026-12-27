@@ -1,0 +1,48 @@
+# 商铺与饮食
+
+[全部分类](../README.md)　 /　 026–050　 /　 25 件　 /　 [本组完整包](https://github.com/mathway18/Qingwan-City-Assets/releases/download/v1.0.0/02_Shops.zip)　 /　 [导入说明](../docs/City.md)
+
+点击图片查看实渲原图。尺寸为近景模型在当前姿态下的宽、深、高，按毫米取整。每个 GLB 链接打开单件下载页。
+
+| [![026 潮声汽水贩卖机](../Review/Front/026_潮声汽水贩卖机_正面.jpg)](../Review/Front/026_潮声汽水贩卖机_正面.jpg)<br>**026 潮声汽水贩卖机**<br><sub>SeaFizz</sub><br><sub>1016 × 1026 × 1810 mm</sub><br>[背面](../Review/Back/026_潮声汽水贩卖机_背面.jpg)　[三档](../Review/Levels/026_潮声汽水贩卖机_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/026_SeaFizz.glb) | [![027 海风路绿色邮筒](../Review/Front/027_海风路绿色邮筒_正面.jpg)](../Review/Front/027_海风路绿色邮筒_正面.jpg)<br>**027 海风路绿色邮筒**<br><sub>GullPost</sub><br><sub>584 × 646 × 1758 mm</sub><br>[背面](../Review/Back/027_海风路绿色邮筒_背面.jpg)　[三档](../Review/Levels/027_海风路绿色邮筒_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/027_GullPost.glb) | [![028 潮邻便利店](../Review/Front/028_潮邻便利店_正面.jpg)](../Review/Front/028_潮邻便利店_正面.jpg)<br>**028 潮邻便利店**<br><sub>ChaolinMart</sub><br><sub>6333 × 7234 × 3640 mm</sub><br>[背面](../Review/Back/028_潮邻便利店_背面.jpg)　[三档](../Review/Levels/028_潮邻便利店_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/028_ChaolinMart.glb) |
+| :--: | :--: | :--: |
+| [![029 阿华煎饼果子车](../Review/Front/029_阿华煎饼果子车_正面.jpg)](../Review/Front/029_阿华煎饼果子车_正面.jpg)<br>**029 阿华煎饼果子车**<br><sub>BreakfastCart</sub><br><sub>2065 × 1211 × 2188 mm</sub><br>[背面](../Review/Back/029_阿华煎饼果子车_背面.jpg)　[三档](../Review/Levels/029_阿华煎饼果子车_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/029_BreakfastCart.glb) | [![030 清风茶楼点心盘](../Review/Front/030_清风茶楼点心盘_正面.jpg)](../Review/Front/030_清风茶楼点心盘_正面.jpg)<br>**030 清风茶楼点心盘**<br><sub>TeahousePastries</sub><br><sub>379 × 254 × 103 mm</sub><br>[背面](../Review/Back/030_清风茶楼点心盘_背面.jpg)　[三档](../Review/Levels/030_清风茶楼点心盘_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/030_TeahousePastries.glb) | [![031 晴湾面包房藤筐展架](../Review/Front/031_晴湾面包房藤筐展架_正面.jpg)](../Review/Front/031_晴湾面包房藤筐展架_正面.jpg)<br>**031 晴湾面包房藤筐展架**<br><sub>MorningBread</sub><br><sub>1049 × 639 × 1465 mm</sub><br>[背面](../Review/Back/031_晴湾面包房藤筐展架_背面.jpg)　[三档](../Review/Levels/031_晴湾面包房藤筐展架_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/031_MorningBread.glb) |
+| [![032 听潮唱片试听台](../Review/Front/032_听潮唱片试听台_正面.jpg)](../Review/Front/032_听潮唱片试听台_正面.jpg)<br>**032 听潮唱片试听台**<br><sub>TideRecords</sub><br><sub>904 × 566 × 1052 mm</sub><br>[背面](../Review/Back/032_听潮唱片试听台_背面.jpg)　[三档](../Review/Levels/032_听潮唱片试听台_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/032_TideRecords.glb) | [![033 莓好奶茶封口机](../Review/Front/033_莓好奶茶封口机_正面.jpg)](../Review/Front/033_莓好奶茶封口机_正面.jpg)<br>**033 莓好奶茶封口机**<br><sub>BerrySealer</sub><br><sub>336 × 618 × 695 mm</sub><br>[背面](../Review/Back/033_莓好奶茶封口机_背面.jpg)　[三档](../Review/Levels/033_莓好奶茶封口机_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/033_BerrySealer.glb) | [![034 南港大排档手绘菜单](../Review/Front/034_南港大排档手绘菜单_正面.jpg)](../Review/Front/034_南港大排档手绘菜单_正面.jpg)<br>**034 南港大排档手绘菜单**<br><sub>HarbourGrill</sub><br><sub>787 × 384 × 1294 mm</sub><br>[背面](../Review/Back/034_南港大排档手绘菜单_背面.jpg)　[三档](../Review/Levels/034_南港大排档手绘菜单_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/034_HarbourGrill.glb) |
+| [![035 晴湾双拼甜筒灯](../Review/Front/035_晴湾双拼甜筒灯_正面.jpg)](../Review/Front/035_晴湾双拼甜筒灯_正面.jpg)<br>**035 晴湾双拼甜筒灯**<br><sub>SwirlCone</sub><br><sub>662 × 661 × 1601 mm</sub><br>[背面](../Review/Back/035_晴湾双拼甜筒灯_背面.jpg)　[三档](../Review/Levels/035_晴湾双拼甜筒灯_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/035_SwirlCone.glb) | [![036 南港海鲜冰台](../Review/Front/036_南港海鲜冰台_正面.jpg)](../Review/Front/036_南港海鲜冰台_正面.jpg)<br>**036 南港海鲜冰台**<br><sub>HarbourCatch</sub><br><sub>1813 × 914 × 1140 mm</sub><br>[背面](../Review/Back/036_南港海鲜冰台_背面.jpg)　[三档](../Review/Levels/036_南港海鲜冰台_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/036_HarbourCatch.glb) | [![037 潮邻便利店收银台](../Review/Front/037_潮邻便利店收银台_正面.jpg)](../Review/Front/037_潮邻便利店收银台_正面.jpg)<br>**037 潮邻便利店收银台**<br><sub>ChaolinCheckout</sub><br><sub>1181 × 733 × 1311 mm</sub><br>[背面](../Review/Back/037_潮邻便利店收银台_背面.jpg)　[三档](../Review/Levels/037_潮邻便利店收银台_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/037_ChaolinCheckout.glb) |
+| [![038 满载超市推车](../Review/Front/038_满载超市推车_正面.jpg)](../Review/Front/038_满载超市推车_正面.jpg)<br>**038 满载超市推车**<br><sub>MarketBasket</sub><br><sub>973 × 534 × 1147 mm</sub><br>[背面](../Review/Back/038_满载超市推车_背面.jpg)　[三档](../Review/Levels/038_满载超市推车_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/038_MarketBasket.glb) | [![039 薄荷伞手搓冰粉摊](../Review/Front/039_薄荷伞手搓冰粉摊_正面.jpg)](../Review/Front/039_薄荷伞手搓冰粉摊_正面.jpg)<br>**039 薄荷伞手搓冰粉摊**<br><sub>SummerJelly</sub><br><sub>1941 × 1872 × 2220 mm</sub><br>[背面](../Review/Back/039_薄荷伞手搓冰粉摊_背面.jpg)　[三档](../Review/Levels/039_薄荷伞手搓冰粉摊_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/039_SummerJelly.glb) | [![040 拾光花房阶梯花架](../Review/Front/040_拾光花房阶梯花架_正面.jpg)](../Review/Front/040_拾光花房阶梯花架_正面.jpg)<br>**040 拾光花房阶梯花架**<br><sub>ShiguangFlowers</sub><br><sub>1315 × 786 × 1464 mm</sub><br>[背面](../Review/Back/040_拾光花房阶梯花架_背面.jpg)　[三档](../Review/Levels/040_拾光花房阶梯花架_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/040_ShiguangFlowers.glb) |
+| [![041 兰州牛肉面悬挑招牌](../Review/Front/041_兰州牛肉面悬挑招牌_正面.jpg)](../Review/Front/041_兰州牛肉面悬挑招牌_正面.jpg)<br>**041 兰州牛肉面悬挑招牌**<br><sub>HandPulledSign</sub><br><sub>1336 × 365 × 1557 mm</sub><br>[背面](../Review/Back/041_兰州牛肉面悬挑招牌_背面.jpg)　[三档](../Review/Levels/041_兰州牛肉面悬挑招牌_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/041_HandPulledSign.glb) | [![042 兰州牛肉面套餐](../Review/Front/042_兰州牛肉面套餐_正面.jpg)](../Review/Front/042_兰州牛肉面套餐_正面.jpg)<br>**042 兰州牛肉面套餐**<br><sub>ClearBroth</sub><br><sub>440 × 322 × 145 mm</sub><br>[背面](../Review/Back/042_兰州牛肉面套餐_背面.jpg)　[三档](../Review/Levels/042_兰州牛肉面套餐_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/042_ClearBroth.glb) | [![043 早茶铺竹蒸笼](../Review/Front/043_早茶铺竹蒸笼_正面.jpg)](../Review/Front/043_早茶铺竹蒸笼_正面.jpg)<br>**043 早茶铺竹蒸笼**<br><sub>BambooBreakfast</sub><br><sub>369 × 424 × 304 mm</sub><br>[背面](../Review/Back/043_早茶铺竹蒸笼_背面.jpg)　[三档](../Review/Levels/043_早茶铺竹蒸笼_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/043_BambooBreakfast.glb) |
+| [![044 茉莉甜品弧面冷柜](../Review/Front/044_茉莉甜品弧面冷柜_正面.jpg)](../Review/Front/044_茉莉甜品弧面冷柜_正面.jpg)<br>**044 茉莉甜品弧面冷柜**<br><sub>JasminePatisserie</sub><br><sub>1532 × 858 × 1566 mm</sub><br>[背面](../Review/Back/044_茉莉甜品弧面冷柜_背面.jpg)　[三档](../Review/Levels/044_茉莉甜品弧面冷柜_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/044_JasminePatisserie.glb) | [![045 潮绣坊新中式马面裙](../Review/Front/045_潮绣坊新中式马面裙_正面.jpg)](../Review/Front/045_潮绣坊新中式马面裙_正面.jpg)<br>**045 潮绣坊新中式马面裙**<br><sub>BrocadeWindow</sub><br><sub>921 × 624 × 1784 mm</sub><br>[背面](../Review/Back/045_潮绣坊新中式马面裙_背面.jpg)　[三档](../Review/Levels/045_潮绣坊新中式马面裙_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/045_BrocadeWindow.glb) | [![046 灯塔湾冲浪板租赁架](../Review/Front/046_灯塔湾冲浪板租赁架_正面.jpg)](../Review/Front/046_灯塔湾冲浪板租赁架_正面.jpg)<br>**046 灯塔湾冲浪板租赁架**<br><sub>LighthouseSurf</sub><br><sub>1885 × 823 × 2334 mm</sub><br>[背面](../Review/Back/046_灯塔湾冲浪板租赁架_背面.jpg)　[三档](../Review/Levels/046_灯塔湾冲浪板租赁架_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/046_LighthouseSurf.glb) |
+| [![047 街坊理发三色灯](../Review/Front/047_街坊理发三色灯_正面.jpg)](../Review/Front/047_街坊理发三色灯_正面.jpg)<br>**047 街坊理发三色灯**<br><sub>BarberBeacon</sub><br><sub>910 × 344 × 1541 mm</sub><br>[背面](../Review/Back/047_街坊理发三色灯_背面.jpg)　[三档](../Review/Levels/047_街坊理发三色灯_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/047_BarberBeacon.glb) | [![048 一串春甜糖葫芦亭](../Review/Front/048_一串春甜糖葫芦亭_正面.jpg)](../Review/Front/048_一串春甜糖葫芦亭_正面.jpg)<br>**048 一串春甜糖葫芦亭**<br><sub>CrystalHaws</sub><br><sub>1190 × 836 × 1685 mm</sub><br>[背面](../Review/Back/048_一串春甜糖葫芦亭_背面.jpg)　[三档](../Review/Levels/048_一串春甜糖葫芦亭_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/048_CrystalHaws.glb) | [![049 巷子口麻辣烫店](../Review/Front/049_巷子口麻辣烫店_正面.jpg)](../Review/Front/049_巷子口麻辣烫店_正面.jpg)<br>**049 巷子口麻辣烫店**<br><sub>AlleyHotpot</sub><br><sub>6486 × 6358 × 4188 mm</sub><br>[背面](../Review/Back/049_巷子口麻辣烫店_背面.jpg)　[三档](../Review/Levels/049_巷子口麻辣烫店_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/049_AlleyHotpot.glb) |
+| [![050 晴湾瑞狮报时挂钟](../Review/Front/050_晴湾瑞狮报时挂钟_正面.jpg)](../Review/Front/050_晴湾瑞狮报时挂钟_正面.jpg)<br>**050 晴湾瑞狮报时挂钟**<br><sub>LionDrumClock</sub><br><sub>690 × 419 × 1193 mm</sub><br>[背面](../Review/Back/050_晴湾瑞狮报时挂钟_背面.jpg)　[三档](../Review/Levels/050_晴湾瑞狮报时挂钟_精度对比.jpg)<br>[近景 GLB](../Game/LOD0/050_LionDrumClock.glb) |   |   |
+
+## 物件说明
+
+| 编号 | 名称 | 设计与用途 | 近景三角面 |
+|:---|:---|:---|---:|
+| 026 | 潮声汽水贩卖机 | 三排瓶罐逐列定价，支持布置扫码与投币交互，两侧绘有晴湾海滨日出。 | 40,376 |
+| 027 | 海风路绿色邮筒 | 墨绿色铸铁筒身带有开箱时间表和收信锁门，穹顶停着戴水手帽的海鸥。 | 26,804 |
+| 028 | 潮邻便利店 | 双扇滑门之间留出通行空间，店内设收银、快递格、咖啡热食区、果台和冰饮冷藏柜。 | 199,156 |
+| 029 | 阿华煎饼果子车 | 早市推车的圆鏊上摊着鸡蛋煎饼，配菜格里备有生菜、薄脆和鸡蛋。 | 73,468 |
+| 030 | 清风茶楼点心盘 | 描金茶盘摆着青花盖碗、荷花酥、青团、绿豆糕、橘子酥和桂花糕。 | 36,418 |
+| 031 | 晴湾面包房藤筐展架 | 三层斜篮陈列港式菠萝包、火腿毛毛虫和香葱肉松包。 | 42,744 |
+| 032 | 听潮唱片试听台 | 胡桃木试听台收纳唱片、音箱和头戴耳机，三张原创封面描绘南港一日。 | 22,446 |
+| 033 | 莓好奶茶封口机 | 双卷膜轴接入压杯头，托杯滑台上放着一杯珍珠奶茶。 | 22,480 |
+| 034 | 南港大排档手绘菜单 | 折叠木架两侧串着暖光灯泡，门楣上盘着一只立体红虾。 | 17,208 |
+| 035 | 晴湾双拼甜筒灯 | 交叉华夫纹包着草莓和香草双色旋纹，锥体两侧各有一枚圆价签。 | 43,952 |
+| 036 | 南港海鲜冰台 | 小黄鱼、海鲈和梭子蟹分格陈列在斜冰床上，后面留有冷柜舱门。 | 34,720 |
+| 037 | 潮邻便利店收银台 | 顾客屏与收银屏同步显示三件商品总额，配扫码枪、出纸机和糖果盒。 | 16,368 |
+| 038 | 满载超市推车 | 带红色扶手的镀铬线篮装着鲜奶、长面包、青葱和洗衣液。 | 25,750 |
+| 039 | 薄荷伞手搓冰粉摊 | 波浪伞下的折叠摊位摆着保冷箱、八格配料和两摞瓷碗。 | 27,306 |
+| 040 | 拾光花房阶梯花架 | 木架上五只彩釉花桶分盛粉玫瑰、雏菊、绣球、向日葵和郁金香。 | 56,722 |
+| 041 | 兰州牛肉面悬挑招牌 | 双面灯牌用筷子挑起发光面条，支架下垂着一对红穗。 | 22,464 |
+| 042 | 兰州牛肉面套餐 | 牛骨汤上铺着薄切牛肉、萝卜片和蒜苗，木盘另备辣椒油和蒜瓣。 | 52,672 |
+| 043 | 早茶铺竹蒸笼 | 编竹盖倚在双层蒸笼背后，七只包子的收口各有旋捏褶纹。 | 34,158 |
+| 044 | 茉莉甜品弧面冷柜 | 弧形玻璃内摆着草莓鲜奶、黑森林、芒果慕斯和单人甜品，背面有取货滑窗。 | 86,330 |
+| 045 | 潮绣坊新中式马面裙 | 展台上的织锦马面裙配立领斜襟衫，裙门绣折枝花，腰间缀金线双穗。 | 70,326 |
+| 046 | 灯塔湾冲浪板租赁架 | 短板、长板和鱼板分别塑形，含防滑脚垫、板尾鳍、脚绳和租价标牌。 | 36,570 |
+| 047 | 街坊理发三色灯 | 螺纹灯芯套着透明外筒，黄铜装饰、剪刀徽记和竖招牌正反两面均可见。 | 30,018 |
+| 048 | 一串春甜糖葫芦亭 | 玻璃小亭内分排摆好山楂、青提、金桔和草莓，屋脊配铜饰压条。 | 52,820 |
+| 049 | 巷子口麻辣烫店 | 店内设双排卡座、十八格自选冷台和取餐灶台，街面挑棚与后巷设备均可分件编辑。 | 155,062 |
+| 050 | 晴湾瑞狮报时挂钟 | 醒狮眉眼、金角和舞狮鼓面逐层搭建，钟盘下悬中国结，背后可见石英机芯。 | 42,795 |
+
+[返回全部分类](../README.md)　 /　 [CC BY 4.0](../LICENSE.md)
