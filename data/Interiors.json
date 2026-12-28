@@ -1,0 +1,2723 @@
+[
+  {
+    "id": 431,
+    "key": "BlindCorner",
+    "name": "转角填充柜与嵌入桶",
+    "description": "石英石台板挖出投料圆口，嵌入带木钮盖的不锈钢提桶，下部设调平脚与可拆检修板。",
+    "size": [
+      0.6,
+      0.6,
+      0.8912
+    ],
+    "aabb": [
+      [
+        -0.3,
+        -0.3,
+        0.0
+      ],
+      [
+        0.3,
+        0.3,
+        0.8912
+      ]
+    ],
+    "view": [
+      6.3,
+      -9.21,
+      6.94
+    ],
+    "parts": [
+      "QuartzSlab",
+      "LaminatedFrame",
+      "VentAndRiser",
+      "RemovableAccessPanel",
+      "LevellingFeet",
+      "DropInCaddy",
+      "CaddyLid"
+    ],
+    "colliders": 3,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3569828,
+        "vertices": 23349,
+        "triangles": 21858,
+        "primitives": 6,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 1211,
+        "aoMean": 0.69944,
+        "filtered": 0,
+        "minimum": [
+          -0.3,
+          -0.3,
+          0.0
+        ],
+        "maximum": [
+          0.3,
+          0.3,
+          0.8912
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1335572,
+        "vertices": 10632,
+        "triangles": 9466,
+        "primitives": 6,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 390,
+        "aoMean": 0.72256,
+        "filtered": 0,
+        "minimum": [
+          -0.3,
+          -0.3,
+          0.0
+        ],
+        "maximum": [
+          0.3,
+          0.3,
+          0.8912
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 262060,
+        "vertices": 5316,
+        "triangles": 4880,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.73486,
+        "filtered": 0,
+        "minimum": [
+          -0.3,
+          -0.3,
+          0.0
+        ],
+        "maximum": [
+          0.3,
+          0.3,
+          0.8912
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      }
+    ],
+    "dock": "宽深各 0.60 m。转角两柜之间嵌入，直角边沿对齐 351 与 355。石材顶面 0.860 m，盖钮高于石材面，嵌入桶沿 +Z 提出。",
+    "pivots": {
+      "DropInCaddy": [
+        -0.033,
+        -0.047,
+        0.86
+      ],
+      "CaddyLid": [
+        -0.033,
+        -0.047,
+        0.862
+      ]
+    },
+    "category": "转角与居家陈设",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "431_转角填充柜与嵌入桶",
+    "files": {
+      "Blender/431_转角填充柜与嵌入桶.blend": "e36a39860e67f4f2116cea682f83c6e468f7ef04bb7fa4f314575919b30d793c",
+      "Game/LOD0/431_转角填充柜与嵌入桶.glb": "42c76382abdeef0b5352b5fd3b860141491c7c55677bc5eacdb203c52019b8ff",
+      "Game/LOD1/431_转角填充柜与嵌入桶.glb": "1a70ce1f6c8f575f88a21595af102243c4b09a9c5ebd9e688872ea1a386a01cc",
+      "Game/LOD2/431_转角填充柜与嵌入桶.glb": "8e3fa6ba654f9a7e1b1a8d1af59e7d0abd8363055c7c29c430c6ce37970ea258",
+      "Game/Collision/431_转角填充柜与嵌入桶.glb": "39f28bf8b9f2693a8eed851b6f8ac0389cd57d08c0ae5267cccf048c9322b0f7",
+      "Review/Front/431_转角填充柜与嵌入桶_正面.jpg": "5361677ccfa42413f2c968f537875bc9048f924883fff9a0f384578ab21fdbb2",
+      "Review/Back/431_转角填充柜与嵌入桶_背面.jpg": "f9d3ce14178dfe9699e5a63b8d32c84190626e2ca398763fcf370b20ced5d93d",
+      "Review/Levels/431_转角填充柜与嵌入桶_精度对比.jpg": "27b78b759438f1dece2f0a43496963539db4307d9f9e12e1e700e0b67562ea0b",
+      "Review/Measurements/431_转角填充柜与嵌入桶_尺寸.jpg": "81f386bb33e358ebea3edab54fdf006f5af0d2430d5fa7eaa14ceb1bfbaf1e3a"
+    }
+  },
+  {
+    "id": 432,
+    "key": "LadleBar",
+    "name": "壁挂厨具横杆",
+    "description": "汤勺、开孔锅铲和盘丝漏勺挂在三个弯钩上，擦手巾越过横杆形成一长一短两层。",
+    "size": [
+      0.716,
+      0.12333,
+      0.45512
+    ],
+    "aabb": [
+      [
+        -0.358,
+        -0.12333,
+        0.0
+      ],
+      [
+        0.358,
+        0.0,
+        0.45512
+      ]
+    ],
+    "view": [
+      3.9,
+      -9,
+      3.15
+    ],
+    "parts": [
+      "Brackets",
+      "BrushedRail",
+      "Hooks",
+      "Ladle",
+      "Turner",
+      "WireSkimmer",
+      "TeaTowel"
+    ],
+    "colliders": 2,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3423192,
+        "vertices": 19443,
+        "triangles": 20594,
+        "primitives": 5,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 472,
+        "aoMean": 0.77762,
+        "filtered": 0,
+        "minimum": [
+          -0.358,
+          -0.12333,
+          0.0
+        ],
+        "maximum": [
+          0.358,
+          0.0,
+          0.45512
+        ],
+        "printCount": 0,
+        "offset": -0.101878
+      },
+      {
+        "bytes": 1269356,
+        "vertices": 9922,
+        "triangles": 9428,
+        "primitives": 5,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 368,
+        "aoMean": 0.81392,
+        "filtered": 0,
+        "minimum": [
+          -0.358,
+          -0.12328,
+          0.0
+        ],
+        "maximum": [
+          0.358,
+          0.0,
+          0.45512
+        ],
+        "printCount": 0,
+        "offset": -0.101878
+      },
+      {
+        "bytes": 255068,
+        "vertices": 5170,
+        "triangles": 4834,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.81759,
+        "filtered": 0,
+        "minimum": [
+          -0.358,
+          -0.1234,
+          0.0
+        ],
+        "maximum": [
+          0.358,
+          0.0,
+          0.45512
+        ],
+        "printCount": 0,
+        "offset": -0.101878
+      }
+    ],
+    "dock": "背侧固定点 Y=0，横杆约宽 0.72 m，总高由最长挂布量取。装在墙面，高于厨房台面约 0.30 m。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 14,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "432_壁挂厨具横杆",
+    "files": {
+      "Blender/432_壁挂厨具横杆.blend": "c6de71e131a007dde1259ccfcbabae460898eb0615c6801db69b55b39e9f6537",
+      "Game/LOD0/432_壁挂厨具横杆.glb": "8fdcc743d49db4d8b70324e29a57f7c57282ab793934b6908460be71d0469a5a",
+      "Game/LOD1/432_壁挂厨具横杆.glb": "73d9e8c811a00bba20a0b1a7847b9cf0cedde22a89af8e35d90b5ebceab6ab95",
+      "Game/LOD2/432_壁挂厨具横杆.glb": "ed17fffa1b5153beab6e4fb2f5d3275e2d887968ba5e08ca29e5242be455d869",
+      "Game/Collision/432_壁挂厨具横杆.glb": "9202eb244bac83c6360ddeda047271cc42da86a832557cf524a86fe87b604192",
+      "Review/Front/432_壁挂厨具横杆_正面.jpg": "b4b9bb58e6c3ee50460a31024d6db525174c0395172e681c99d28c069be2febe",
+      "Review/Back/432_壁挂厨具横杆_背面.jpg": "4917bbf9367fa418e2847fb6794309c7f6fb6f80652c9c75351ab5baaa07da9c",
+      "Review/Levels/432_壁挂厨具横杆_精度对比.jpg": "1d977923bc8a84170adeb290a501a04f84b8fc52509b8bb5bf28f0775ac72d6e",
+      "Review/Measurements/432_壁挂厨具横杆_尺寸.jpg": "e01e387029f3aea7d71c7f5c026baf2b2fae3a47e9182f4d19b4cc4bb6e33c7a"
+    }
+  },
+  {
+    "id": 433,
+    "key": "PorcelainQuiver",
+    "name": "青花海鸟筷筒",
+    "description": "竹筷散成五双，钴蓝水波绕过釉面。筒底开排水孔，三只瓷足落在积水碟里。",
+    "size": [
+      0.11724,
+      0.11724,
+      0.26355
+    ],
+    "aabb": [
+      [
+        -0.05862,
+        -0.05862,
+        0.0
+      ],
+      [
+        0.05862,
+        0.05862,
+        0.26355
+      ]
+    ],
+    "view": [
+      6.3,
+      -11.6,
+      5.06
+    ],
+    "parts": [
+      "DripTray",
+      "PorcelainTube",
+      "Strainer",
+      "WavesAndEgrets",
+      "BambooChopsticks"
+    ],
+    "colliders": 2,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3641560,
+        "vertices": 27134,
+        "triangles": 27632,
+        "primitives": 4,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 853,
+        "aoMean": 0.76497,
+        "filtered": 0,
+        "minimum": [
+          -0.05862,
+          -0.05862,
+          0.0
+        ],
+        "maximum": [
+          0.05862,
+          0.05862,
+          0.26355
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1667688,
+        "vertices": 16299,
+        "triangles": 14752,
+        "primitives": 4,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 681,
+        "aoMean": 0.77706,
+        "filtered": 0,
+        "minimum": [
+          -0.05862,
+          -0.05862,
+          0.0
+        ],
+        "maximum": [
+          0.05862,
+          0.05862,
+          0.26355
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 319148,
+        "vertices": 6688,
+        "triangles": 6084,
+        "primitives": 4,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.80371,
+        "filtered": 8,
+        "minimum": [
+          -0.05862,
+          -0.05862,
+          0.0
+        ],
+        "maximum": [
+          0.05862,
+          0.05862,
+          0.26355
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      }
+    ],
+    "dock": "集水碟落台，放置面直径约 0.116 m，顶部留出取筷和提筒的高度。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 14,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "433_青花海鸟筷筒",
+    "files": {
+      "Blender/433_青花海鸟筷筒.blend": "eb529c634ade29378a4333e648c041bcb6c83d059944cac10c8d6e4f74a5f108",
+      "Game/LOD0/433_青花海鸟筷筒.glb": "8422d59757adfc9adbc5a5b3dc7c0e69f5006cdbefc7b3b2313d399aab9d0a55",
+      "Game/LOD1/433_青花海鸟筷筒.glb": "8b7e7014afcdf9633de5fe7717808909ba8e188af96a7e313e21704eaf0fd5d7",
+      "Game/LOD2/433_青花海鸟筷筒.glb": "41962cf0b37539a641c02a549887f69dfd60b45ac89f8accec7b2fc0677b76f3",
+      "Game/Collision/433_青花海鸟筷筒.glb": "3f989ba6064fcaf32171fec1c73c5698bf15971bd0e9c4728fee4226ca9011cf",
+      "Review/Front/433_青花海鸟筷筒_正面.jpg": "15b7ff0a2f10a53279e4f7f353c624c6a0cb1c08e7c4a0c5d4534aafdfecc5cc",
+      "Review/Back/433_青花海鸟筷筒_背面.jpg": "f998caad7aab6a8bd84cc7626dfa59d9f5f2b285f4a8053f57a9dae5c246eeed",
+      "Review/Levels/433_青花海鸟筷筒_精度对比.jpg": "c83630e1a6c215314a4be04bff77a9a801e39113802b972157870d76dc85b6be",
+      "Review/Measurements/433_青花海鸟筷筒_尺寸.jpg": "6a413af6d1aaad195eeb3739b170b569b29012de810ec3db849cf3eb4f394cd1"
+    }
+  },
+  {
+    "id": 434,
+    "key": "ReturnMat",
+    "name": "双鱼回家门垫",
+    "description": "椰棕色圈绒、锁边、双鱼水纹与背面防滑条。门垫正面从进门方向读。",
+    "size": [
+      0.765,
+      0.441,
+      0.01461
+    ],
+    "aabb": [
+      [
+        -0.3825,
+        -0.2205,
+        0.0
+      ],
+      [
+        0.3825,
+        0.2205,
+        0.01461
+      ]
+    ],
+    "view": [
+      2.7,
+      -9.2,
+      9.84
+    ],
+    "parts": [
+      "RubberBacking",
+      "JuteLoops",
+      "ReinforcedHem",
+      "InkFishMotif",
+      "NonSlipRibs"
+    ],
+    "colliders": 1,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3028176,
+        "vertices": 15175,
+        "triangles": 10114,
+        "primitives": 3,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 1311,
+        "aoMean": 0.6042,
+        "filtered": 0,
+        "minimum": [
+          -0.3825,
+          -0.2205,
+          0.0
+        ],
+        "maximum": [
+          0.3825,
+          0.2205,
+          0.01461
+        ],
+        "printCount": 1,
+        "offset": 0.000415
+      },
+      {
+        "bytes": 812084,
+        "vertices": 3202,
+        "triangles": 2214,
+        "primitives": 3,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 414,
+        "aoMean": 0.68147,
+        "filtered": 0,
+        "minimum": [
+          -0.3825,
+          -0.2205,
+          0.0
+        ],
+        "maximum": [
+          0.3825,
+          0.2205,
+          0.0142
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 81632,
+        "vertices": 392,
+        "triangles": 346,
+        "primitives": 3,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.79467,
+        "filtered": 0,
+        "minimum": [
+          -0.3825,
+          -0.2205,
+          0.0
+        ],
+        "maximum": [
+          0.3825,
+          0.2205,
+          0.0142
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "长边沿 X，文字下缘靠近 -Y，地面 z=0，须检查门扇扫过的底边高度。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 9,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "434_双鱼回家门垫",
+    "files": {
+      "Blender/434_双鱼回家门垫.blend": "a45d9ecec5225d02cef19b6f55266f5a3878df7694f40ed14cc60403a576d951",
+      "Game/LOD0/434_双鱼回家门垫.glb": "c4e7ea29f0bb5d864816184636e66dd60e83502f0b0ff21688e186f594845194",
+      "Game/LOD1/434_双鱼回家门垫.glb": "6f8517ae33c2b6d400f7e7ba69e1c05fffe2b14db0d2e2cfbb6bbe7568de400e",
+      "Game/LOD2/434_双鱼回家门垫.glb": "69d220f5daff732c1cb1344747ba8a1464e59a7da314a66009908f85af7af2a8",
+      "Game/Collision/434_双鱼回家门垫.glb": "7be341cc5263f351372c4b0470ef56b5aff248198c19e4364456be69c85bc1a6",
+      "Review/Front/434_双鱼回家门垫_正面.jpg": "52685ae08fd33a73a02460040c1028a72d06211a898332492e6d8651c2af8cdd",
+      "Review/Back/434_双鱼回家门垫_背面.jpg": "2ab7530875a70e5b18be734f40215adcff6255c31fa3dc1d7e7f4a641ebe0fc1",
+      "Review/Levels/434_双鱼回家门垫_精度对比.jpg": "48a7023ce32fdcfb3b30911c20c89eeac38f6a2638c0172d0848af2f3ea4de2d",
+      "Review/Measurements/434_双鱼回家门垫_尺寸.jpg": "6b5c956ccecf7a5fbcc2bb89b4f9b6488658dd029506d5d461dbef29e5a798b4"
+    }
+  },
+  {
+    "id": 435,
+    "key": "BlockTrain",
+    "name": "晴湾号积木小火车",
+    "description": "木头机车牵引观景车和积木货斗，车轮穿过横轴，车端由圆头磁扣衔接。",
+    "size": [
+      0.284,
+      0.05485,
+      0.065
+    ],
+    "aabb": [
+      [
+        -0.142,
+        -0.02742,
+        0.0
+      ],
+      [
+        0.142,
+        0.02742,
+        0.065
+      ]
+    ],
+    "view": [
+      5,
+      -9.1,
+      4.62
+    ],
+    "parts": [
+      "Chassis1",
+      "Axle2",
+      "MagneticLinkage",
+      "Axle1",
+      "EngineCab",
+      "WoodBoiler",
+      "Chassis2",
+      "Axle4",
+      "Axle3",
+      "SightseeingCar",
+      "Chassis3",
+      "Axle6",
+      "Axle5",
+      "BlockWagon",
+      "PuzzleCubes"
+    ],
+    "colliders": 3,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 2664452,
+        "vertices": 16074,
+        "triangles": 16516,
+        "primitives": 4,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 524,
+        "aoMean": 0.74809,
+        "filtered": 0,
+        "minimum": [
+          -0.142,
+          -0.02742,
+          0.0
+        ],
+        "maximum": [
+          0.142,
+          0.02742,
+          0.065
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1117184,
+        "vertices": 8997,
+        "triangles": 7352,
+        "primitives": 3,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 477,
+        "aoMean": 0.75011,
+        "filtered": 0,
+        "minimum": [
+          -0.142,
+          -0.0274,
+          0.0
+        ],
+        "maximum": [
+          0.142,
+          0.0274,
+          0.065
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 213372,
+        "vertices": 4476,
+        "triangles": 3556,
+        "primitives": 3,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.7211,
+        "filtered": 0,
+        "minimum": [
+          -0.142,
+          -0.02732,
+          0.0
+        ],
+        "maximum": [
+          0.142,
+          0.02732,
+          0.065
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      }
+    ],
+    "dock": "机车在 +X，玩具总长约 0.28 m，轮底落地，磁扣同步移动需要另作联动。",
+    "pivots": {
+      "Axle1": [
+        0.124,
+        0,
+        0.012
+      ],
+      "Axle2": [
+        0.072,
+        0,
+        0.012
+      ],
+      "Axle3": [
+        0.026,
+        0,
+        0.012
+      ],
+      "Axle4": [
+        -0.026,
+        0,
+        0.012
+      ],
+      "Axle5": [
+        -0.072,
+        0,
+        0.012
+      ],
+      "Axle6": [
+        -0.124,
+        0,
+        0.012
+      ]
+    },
+    "category": "转角与居家陈设",
+    "packed": 12,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "435_晴湾号积木小火车",
+    "files": {
+      "Blender/435_晴湾号积木小火车.blend": "e8f6095b88264f4d4cfc1446d51c750b401bf1f4853ed0ba7b6eaadd5a9f9c10",
+      "Game/LOD0/435_晴湾号积木小火车.glb": "ec8329535b8135deb6aac234cd704d86376088eb5bfc6dc0355d9c29e965c40b",
+      "Game/LOD1/435_晴湾号积木小火车.glb": "34d7a7a54193c1be296572b5a6007136448c21ce436059e22685c47644542454",
+      "Game/LOD2/435_晴湾号积木小火车.glb": "f6edc3446e57cfbe2a365b00e589e99bc38533e2daa3fdace1381944a4515951",
+      "Game/Collision/435_晴湾号积木小火车.glb": "a066c5218730c255a87207948ccfa462a2d0325529e40c06791e7b0b51b705f5",
+      "Review/Front/435_晴湾号积木小火车_正面.jpg": "9d3e5f417ca7bb176206adc4d973843c020c4123f291f69ab41373502d5ec42c",
+      "Review/Back/435_晴湾号积木小火车_背面.jpg": "f164604053e27aee8ddb808060fc6fdc72efbdf1b942b12eec2d74ea1bf7a5e8",
+      "Review/Levels/435_晴湾号积木小火车_精度对比.jpg": "07a4e52eda66e2201244dc95c6c170e5acc787bad40c91c354c195d0a7eafba0",
+      "Review/Measurements/435_晴湾号积木小火车_尺寸.jpg": "e0f11d1b32ffc4448e35a70564fe75c165294990cc9492837275af43a06d8d8b"
+    }
+  },
+  {
+    "id": 436,
+    "key": "TideBookends",
+    "name": "海潮书立与小说手账",
+    "description": "两只青色冲压书立夹住十二册书，书脊有独立的中文标题、插画和卷号，手账露出织带与标签。",
+    "size": [
+      0.33214,
+      0.174,
+      0.24878
+    ],
+    "aabb": [
+      [
+        -0.16607,
+        -0.088,
+        0.0
+      ],
+      [
+        0.16607,
+        0.086,
+        0.24878
+      ]
+    ],
+    "view": [
+      3.861,
+      -8.28,
+      3.823
+    ],
+    "parts": [
+      "LeftEnd",
+      "RightEnd",
+      "Binding01",
+      "Binding02",
+      "Binding03",
+      "Binding04",
+      "Binding05",
+      "Binding06",
+      "Binding07",
+      "Binding08",
+      "Binding09",
+      "Binding10",
+      "Binding11",
+      "Binding12"
+    ],
+    "colliders": 4,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5404680,
+        "vertices": 18075,
+        "triangles": 13648,
+        "primitives": 6,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 2109,
+        "aoMean": 0.66606,
+        "filtered": 0,
+        "minimum": [
+          -0.16607,
+          -0.088,
+          0.0
+        ],
+        "maximum": [
+          0.16607,
+          0.086,
+          0.24878
+        ],
+        "printCount": 27,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1418604,
+        "vertices": 8874,
+        "triangles": 6128,
+        "primitives": 6,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 976,
+        "aoMean": 0.70741,
+        "filtered": 0,
+        "minimum": [
+          -0.16607,
+          -0.08796,
+          0.0
+        ],
+        "maximum": [
+          0.16607,
+          0.086,
+          0.24878
+        ],
+        "printCount": 16,
+        "offset": -0.0
+      },
+      {
+        "bytes": 201232,
+        "vertices": 2486,
+        "triangles": 1588,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.74939,
+        "filtered": 0,
+        "minimum": [
+          -0.1658,
+          -0.088,
+          0.0
+        ],
+        "maximum": [
+          0.1658,
+          0.086,
+          0.24878
+        ],
+        "printCount": 12,
+        "offset": -0.0
+      }
+    ],
+    "dock": "书脊朝 −Y。外廓 .332 × .174 × .249 m，底部橡胶垫贴层板。放在 390 左书格时，相对书柜根置于 (−.183,−.014,.8695)。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 20,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "436_海潮书立与小说手账",
+    "files": {
+      "Blender/436_海潮书立与小说手账.blend": "fcb66e6d7a4472818dd8fe493bffca41bd77c649cfc64723e4bb04a1dcfb5860",
+      "Game/LOD0/436_海潮书立与小说手账.glb": "7496747762e35281a93316e571788d477c2a3583a186c63d6ee002f8d11889ae",
+      "Game/LOD1/436_海潮书立与小说手账.glb": "3f70b1dc5eccb95358c48083911f41b07ea08093092c2f79c1aa5413c037af20",
+      "Game/LOD2/436_海潮书立与小说手账.glb": "dbde0a7f026fcc742b4481fa88b526207e6f8ed0fb1e9e9a346ca3dca19bcc44",
+      "Game/Collision/436_海潮书立与小说手账.glb": "c5bde9c047696ba32dc497b5904bdfbc5b43b4b287436d4cec12c3b7988c34ef",
+      "Review/Front/436_海潮书立与小说手账_正面.jpg": "116455a82b12f4a1f518ef51aea2e9eb311a8e6cb0e53780def246337e40ab87",
+      "Review/Back/436_海潮书立与小说手账_背面.jpg": "3e42ca91c268829214cea92c126ffdc02cb32a05c54739ab2a61c7aa23431b0b",
+      "Review/Levels/436_海潮书立与小说手账_精度对比.jpg": "eeffe8960d779981a51500b2cc8df13da743b1aa27cc660ff3d87a9757b7eef8",
+      "Review/Measurements/436_海潮书立与小说手账_尺寸.jpg": "1418a27e2d536b4953f85b07b90fcd71f1a97a255725b0da5e6bd3f03bbaac74"
+    }
+  },
+  {
+    "id": 437,
+    "key": "WindowPothos",
+    "name": "窗台垂藤绿萝",
+    "description": "斑叶从釉陶盆内伸出，长藤越过盆沿并垂下，浅碟和挡水唇各自成形。",
+    "size": [
+      0.25359,
+      0.27639,
+      0.26058
+    ],
+    "aabb": [
+      [
+        -0.13238,
+        -0.13572,
+        0.0
+      ],
+      [
+        0.12122,
+        0.14067,
+        0.26058
+      ]
+    ],
+    "view": [
+      4.014,
+      -8.49,
+      3.778
+    ],
+    "parts": [
+      "DripTray",
+      "CeladonPot",
+      "Substrate",
+      "BarkChips",
+      "LowerCanopy",
+      "UpperCanopy",
+      "GrowthTips",
+      "WindowRunner",
+      "FrontTendril",
+      "SideTendril",
+      "NewShoots"
+    ],
+    "colliders": 1,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5301364,
+        "vertices": 49636,
+        "triangles": 49484,
+        "primitives": 3,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 2384,
+        "aoMean": 0.81432,
+        "filtered": 0,
+        "minimum": [
+          -0.13238,
+          -0.13572,
+          0.0
+        ],
+        "maximum": [
+          0.12122,
+          0.14067,
+          0.26058
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 2044664,
+        "vertices": 21037,
+        "triangles": 19604,
+        "primitives": 3,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 1021,
+        "aoMean": 0.83143,
+        "filtered": 0,
+        "minimum": [
+          -0.13238,
+          -0.13648,
+          0.0
+        ],
+        "maximum": [
+          0.12122,
+          0.14104,
+          0.2605
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 300248,
+        "vertices": 6322,
+        "triangles": 6276,
+        "primitives": 3,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.87905,
+        "filtered": 0,
+        "minimum": [
+          -0.13238,
+          -0.13648,
+          0.0
+        ],
+        "maximum": [
+          0.12122,
+          0.14104,
+          0.2605
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      }
+    ],
+    "dock": "底碟直径约 .154 m，整株 .254 × .276 × .261 m。托碟贴台面，根心离墙至少 .16 m。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 11,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "437_窗台垂藤绿萝",
+    "files": {
+      "Blender/437_窗台垂藤绿萝.blend": "158363f5785db4df243ae07c9642119cf99dddb764043b98ee6c9247747ec0fb",
+      "Game/LOD0/437_窗台垂藤绿萝.glb": "9dc70289deae53d7713e8d3b7344a301e2fa1e6f5b8e26044452bf44fd7b7019",
+      "Game/LOD1/437_窗台垂藤绿萝.glb": "69987f303ba7907ebddad570f39cdc1143206efa4986112267fd4e949fd7dc67",
+      "Game/LOD2/437_窗台垂藤绿萝.glb": "e5a7dbc9c2c8a6bd835632d2b0e3536fb87cf11aa7583409005865d1d9aa8f5c",
+      "Game/Collision/437_窗台垂藤绿萝.glb": "7cc84c908a047feede93d55029784ac5bebf03413b21fe4771f39c8ca97ded15",
+      "Review/Front/437_窗台垂藤绿萝_正面.jpg": "1345c0329c538cc870cf6c1edc126afa1c6eeba437a93c9f823824cc2d156fe4",
+      "Review/Back/437_窗台垂藤绿萝_背面.jpg": "a1d42dabf780a39be0d2dafac8e22e337b525ef74f08b094c81d1e6661a209b5",
+      "Review/Levels/437_窗台垂藤绿萝_精度对比.jpg": "ad10530ec494d06b840375e30e8cd6c5f50f62dc60df0a7679dc3be4059e9e96",
+      "Review/Measurements/437_窗台垂藤绿萝_尺寸.jpg": "b83df96b78377473fbbe3b03fa2431a90b0700a4070dcf73be8f3afb93778f63"
+    }
+  },
+  {
+    "id": 438,
+    "key": "BirdParadise",
+    "name": "大叶鹤望兰与窑变陶盆",
+    "description": "十二片大叶沿中脉弯曲，老叶边缘自然开裂，泥面能看到叶鞘、新卷叶、树皮和陶粒，下承浅碟。",
+    "size": [
+      0.6577,
+      0.61017,
+      1.37751
+    ],
+    "aabb": [
+      [
+        -0.3275,
+        -0.31913,
+        0.0
+      ],
+      [
+        0.3302,
+        0.29104,
+        1.37751
+      ]
+    ],
+    "view": [
+      3.857,
+      -8.386,
+      2.534
+    ],
+    "parts": [
+      "DripTray",
+      "FiredClay",
+      "FlutedSlip",
+      "GlazeBands",
+      "Substrate",
+      "BarkChips",
+      "Petioles",
+      "LeafSheaths",
+      "Blade01",
+      "Blade02",
+      "Blade03",
+      "Blade04",
+      "Blade05",
+      "Blade06",
+      "Blade07",
+      "Blade08",
+      "Blade09",
+      "Blade10",
+      "Blade11",
+      "Blade12",
+      "RolledLeaf",
+      "BasalFans"
+    ],
+    "colliders": 2,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5464008,
+        "vertices": 52621,
+        "triangles": 57090,
+        "primitives": 3,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 1521,
+        "aoMean": 0.75069,
+        "filtered": 0,
+        "minimum": [
+          -0.3275,
+          -0.31913,
+          0.0
+        ],
+        "maximum": [
+          0.3302,
+          0.29104,
+          1.37751
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 2079152,
+        "vertices": 21621,
+        "triangles": 22564,
+        "primitives": 3,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 712,
+        "aoMean": 0.73029,
+        "filtered": 0,
+        "minimum": [
+          -0.3275,
+          -0.31898,
+          0.0
+        ],
+        "maximum": [
+          0.3302,
+          0.29104,
+          1.37751
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      },
+      {
+        "bytes": 238544,
+        "vertices": 4839,
+        "triangles": 5880,
+        "primitives": 3,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.77705,
+        "filtered": 0,
+        "minimum": [
+          -0.3275,
+          -0.31898,
+          0.0
+        ],
+        "maximum": [
+          0.3302,
+          0.29104,
+          1.37751
+        ],
+        "printCount": 0,
+        "offset": -0.0
+      }
+    ],
+    "dock": "接水碟直径 .366 m。整株 .658 × .610 × 1.378 m，落地放置时按陶盆中心留出至少 .37 m 半径。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 11,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "438_大叶鹤望兰与窑变陶盆",
+    "files": {
+      "Blender/438_大叶鹤望兰与窑变陶盆.blend": "21a37bd3989e1f9d5107404aafcae7bd7861caa303912aaf64d6337a9e21fc44",
+      "Game/LOD0/438_大叶鹤望兰与窑变陶盆.glb": "e64fdd6d30a2380f9484f6014bd560873590c01b71d8887adcadfc92fd6357ab",
+      "Game/LOD1/438_大叶鹤望兰与窑变陶盆.glb": "428f49fbc8406dee13afbea3468909074ea00b3219536e56bb6f0a6552cbdfee",
+      "Game/LOD2/438_大叶鹤望兰与窑变陶盆.glb": "a2c658cc325319b0a72ecf76d7b71f23e9a42b3f2b1121422cd9883b63036bc4",
+      "Game/Collision/438_大叶鹤望兰与窑变陶盆.glb": "d863d6f97f6f4d2fd2bd77857f1af2a691cd74c5e29c04f0f043f4371ad43965",
+      "Review/Front/438_大叶鹤望兰与窑变陶盆_正面.jpg": "675920dab2ad7b1c50652c67efed6a2bb9d1cda971ff112f75a0506db1b7fdd0",
+      "Review/Back/438_大叶鹤望兰与窑变陶盆_背面.jpg": "46bd0b41ec33cf343bf88a0760d92b261ef85786831691f8b7991949d5848121",
+      "Review/Levels/438_大叶鹤望兰与窑变陶盆_精度对比.jpg": "220501d36c7ef07b3485f3e12897b62bbe47f479243ad29a5289423b1f0caf33",
+      "Review/Measurements/438_大叶鹤望兰与窑变陶盆_尺寸.jpg": "48392ea8d101bacf01e7cab0227a9cb85c946700cafcc8f1df63c9100ca8db72"
+    }
+  },
+  {
+    "id": 439,
+    "key": "AugustFrame",
+    "name": "灯塔湾八月合影",
+    "description": "胡桃木斜拼相框里有一家三口的原创海边合影，背面有黄铜转片、折脚、限位带和落地胶垫。",
+    "size": [
+      0.222,
+      0.10806,
+      0.17313
+    ],
+    "aabb": [
+      [
+        -0.111,
+        -0.05236,
+        0.0
+      ],
+      [
+        0.111,
+        0.0557,
+        0.17313
+      ]
+    ],
+    "view": [
+      3.271,
+      -9.5,
+      2.459
+    ],
+    "parts": [
+      "WalnutMoulding",
+      "Backing",
+      "MatAndPrint",
+      "Glazing",
+      "RotatingClips",
+      "HangingEye",
+      "SupportHinge",
+      "Easel",
+      "LimitingStrap"
+    ],
+    "colliders": 2,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3064944,
+        "vertices": 7972,
+        "triangles": 8296,
+        "primitives": 7,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 533,
+        "aoMean": 0.79098,
+        "filtered": 0,
+        "minimum": [
+          -0.111,
+          -0.05236,
+          0.0
+        ],
+        "maximum": [
+          0.111,
+          0.0557,
+          0.17313
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      },
+      {
+        "bytes": 903056,
+        "vertices": 2243,
+        "triangles": 1412,
+        "primitives": 7,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 294,
+        "aoMean": 0.73591,
+        "filtered": 0,
+        "minimum": [
+          -0.111,
+          -0.05236,
+          0.0
+        ],
+        "maximum": [
+          0.111,
+          0.0557,
+          0.173
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      },
+      {
+        "bytes": 124596,
+        "vertices": 1131,
+        "triangles": 712,
+        "primitives": 7,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.73034,
+        "filtered": 0,
+        "minimum": [
+          -0.111,
+          -0.05196,
+          0.0
+        ],
+        "maximum": [
+          0.111,
+          0.0557,
+          0.17295
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "宽 .222、深 .108、高 .173 m。正面朝 −Y，展开式后撑和前框底垫共同落在桌面。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 22,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "439_灯塔湾八月合影",
+    "files": {
+      "Blender/439_灯塔湾八月合影.blend": "9b69f4b25cb0ee2d6eefd214d90217ed9cfb92ba5a2c21db028197c05f9ef225",
+      "Game/LOD0/439_灯塔湾八月合影.glb": "d79ea8c4201cafa008ea53373c3e993928371b582399f159fba024a25f902675",
+      "Game/LOD1/439_灯塔湾八月合影.glb": "0cecaa4e9f1c0a44413cf2af96a3a3d3b1cc79f9770fc4badf9d85e3de7479f8",
+      "Game/LOD2/439_灯塔湾八月合影.glb": "539a6c62ac308caaacef39b4b0268ba429354b6f43ee3097958031bd927ba5e7",
+      "Game/Collision/439_灯塔湾八月合影.glb": "983c7fef323e0a6b70006e8eb797c6b1caacb0cc5c8a999e0212eae645b7279f",
+      "Review/Front/439_灯塔湾八月合影_正面.jpg": "d26368e1430a17bcacc266ac2e741a6ba560c5abe1d4042350800e9c6e99db48",
+      "Review/Back/439_灯塔湾八月合影_背面.jpg": "e4021a574e39fdb43155d0f01f05524b03bccc851bc24613f5e4fd86fc3a8482",
+      "Review/Levels/439_灯塔湾八月合影_精度对比.jpg": "9e9feeddd1a765fca5215d8406e55472145d876d264c1dd6bd27965c9c2897d3",
+      "Review/Measurements/439_灯塔湾八月合影_尺寸.jpg": "47299539e2e1e0d0eb9b8386728614953d1638c54f274dd12481a7738f90b9ee"
+    }
+  },
+  {
+    "id": 440,
+    "key": "KeepsakeBox",
+    "name": "照片票根布面收纳箱",
+    "description": "压边织带拉耳由十字线和铆钉固定，提起独立盖板可见内衬、底板和抽提带。",
+    "size": [
+      0.33876,
+      0.23599,
+      0.13269
+    ],
+    "aabb": [
+      [
+        -0.16938,
+        -0.12661,
+        0.0
+      ],
+      [
+        0.16938,
+        0.10938,
+        0.13269
+      ]
+    ],
+    "view": [
+      4.226,
+      -9.33,
+      3.901
+    ],
+    "parts": [
+      "BasePanel",
+      "LinenShell",
+      "Lining",
+      "EdgeBinding",
+      "WovenPull",
+      "RearJoin",
+      "IndexWindow",
+      "SideTabs",
+      "StorageLid"
+    ],
+    "colliders": 6,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5716112,
+        "vertices": 51341,
+        "triangles": 36504,
+        "primitives": 6,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 8567,
+        "aoMean": 0.64892,
+        "filtered": 0,
+        "minimum": [
+          -0.16938,
+          -0.12661,
+          0.0
+        ],
+        "maximum": [
+          0.16938,
+          0.10938,
+          0.13269
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1258772,
+        "vertices": 8966,
+        "triangles": 8992,
+        "primitives": 6,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 547,
+        "aoMean": 0.65645,
+        "filtered": 0,
+        "minimum": [
+          -0.16919,
+          -0.12654,
+          0.0
+        ],
+        "maximum": [
+          0.16919,
+          0.10919,
+          0.13269
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 164352,
+        "vertices": 3106,
+        "triangles": 3006,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.68847,
+        "filtered": 0,
+        "minimum": [
+          -0.16929,
+          -0.12573,
+          0.0
+        ],
+        "maximum": [
+          0.16929,
+          0.10929,
+          0.1318
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "外廓 .339 × .236 × .133 m。放 390 右格时根置于 (.250,−.011,.8695)。盖板 StorageLid 可向上取出，叠放根高度每层增 .1318 m。",
+    "pivots": {},
+    "category": "转角与居家陈设",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "440_照片票根布面收纳箱",
+    "files": {
+      "Blender/440_照片票根布面收纳箱.blend": "b6922a435997bcc1c8c92920f3214f689cc0f485033922fd948b7a7844c334ab",
+      "Game/LOD0/440_照片票根布面收纳箱.glb": "edf99e2b6714287d05ef945df39a0e8223632a6e1edcb7bc0c6ca1c3137a0a68",
+      "Game/LOD1/440_照片票根布面收纳箱.glb": "cf39ff350931e861ba32e6a60a5a9a938108136bdc4cd89d59abc4500aadd0d4",
+      "Game/LOD2/440_照片票根布面收纳箱.glb": "0f678a90540f9343c413105c098ab59433216614850b589c129d4bf713975e76",
+      "Game/Collision/440_照片票根布面收纳箱.glb": "a755b233e9db17cee5a0978b700e32e0766dc80564696f7ea35ee21e953eb96b",
+      "Review/Front/440_照片票根布面收纳箱_正面.jpg": "2efb0c1cc24159df8155c9b9a688417484f672a942cca3876f8f6c538a87f0e9",
+      "Review/Back/440_照片票根布面收纳箱_背面.jpg": "4019ba82d1a7e8c63f8fbafc2de4f02910c305e781585b06ba1dcd4bc8f7ee3c",
+      "Review/Levels/440_照片票根布面收纳箱_精度对比.jpg": "d66b59ebe92be830c5686c31e92ac460e11e71a11561857db8a5698fe5720b1d",
+      "Review/Measurements/440_照片票根布面收纳箱_尺寸.jpg": "68beaa6646e92076f344118b851ac92336d105d219418284baf0190766715393"
+    }
+  },
+  {
+    "id": 441,
+    "key": "JuneAlmanac",
+    "name": "灯塔湾六月旅行挂历",
+    "description": "真实开孔的双圈挂历收录原创灯塔湾与旧港电车风景，六月页右下角自然卷起，后续月份可独立翻动。",
+    "size": [
+      0.34685,
+      0.04249,
+      0.52029
+    ],
+    "aabb": [
+      [
+        -0.1725,
+        -0.04249,
+        0.0
+      ],
+      [
+        0.17435,
+        0.0,
+        0.52029
+      ]
+    ],
+    "view": [
+      3.47,
+      -10.7,
+      2.17
+    ],
+    "parts": [
+      "Chipboard",
+      "PerforatedHeader",
+      "TwinLoopBinding",
+      "HangingWire",
+      "PageJune",
+      "PageJuly",
+      "PageAugust",
+      "PageSeptember",
+      "PageOctober",
+      "PageNovember",
+      "PageDecember"
+    ],
+    "colliders": 3,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3657992,
+        "vertices": 27437,
+        "triangles": 27354,
+        "primitives": 4,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 774,
+        "aoMean": 0.68533,
+        "filtered": 0,
+        "minimum": [
+          -0.1725,
+          -0.04249,
+          0.0
+        ],
+        "maximum": [
+          0.17435,
+          0.0,
+          0.52029
+        ],
+        "printCount": 10,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1637144,
+        "vertices": 14085,
+        "triangles": 12176,
+        "primitives": 4,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 1163,
+        "aoMean": 0.71348,
+        "filtered": 0,
+        "minimum": [
+          -0.1725,
+          -0.04249,
+          0.0
+        ],
+        "maximum": [
+          0.17435,
+          0.0,
+          0.52027
+        ],
+        "printCount": 5,
+        "offset": -0.0
+      },
+      {
+        "bytes": 407168,
+        "vertices": 5975,
+        "triangles": 4780,
+        "primitives": 4,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.72942,
+        "filtered": 0,
+        "minimum": [
+          -0.1725,
+          -0.04249,
+          0.0
+        ],
+        "maximum": [
+          0.17435,
+          0.0,
+          0.52014
+        ],
+        "printCount": 5,
+        "offset": -0.0
+      }
+    ],
+    "dock": "背面软垫 y=0 贴墙，面朝 −Y，底边宜装在离地 1.22–1.33 m。金属挂环顶点高约 0.520 m。六月至十二月各页沿 X 轴向外、向上翻，装订条固定。",
+    "pivots": {
+      "PageJune": [
+        0.0,
+        -0.00923,
+        0.48484
+      ],
+      "PageJuly": [
+        0.0,
+        -0.00923,
+        0.48484
+      ],
+      "PageAugust": [
+        0.0,
+        -0.00923,
+        0.48484
+      ],
+      "PageSeptember": [
+        0.0,
+        -0.00923,
+        0.48484
+      ],
+      "PageOctober": [
+        0.0,
+        -0.00923,
+        0.48484
+      ],
+      "PageNovember": [
+        0.0,
+        -0.00923,
+        0.48484
+      ],
+      "PageDecember": [
+        0.0,
+        -0.00923,
+        0.48484
+      ]
+    },
+    "category": "室内软装与生活细节",
+    "packed": 13,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "441_灯塔湾六月旅行挂历",
+    "files": {
+      "Blender/441_灯塔湾六月旅行挂历.blend": "f399d5fe2184643fd04fbb12e8b699770d06dd5a6413ae7d766cedacd0c67d9c",
+      "Game/LOD0/441_灯塔湾六月旅行挂历.glb": "8e50354e7b9cc8aeddcc9ae7c51dcfc02bc4c08eb300a74a3cad9ff35133f365",
+      "Game/LOD1/441_灯塔湾六月旅行挂历.glb": "632590804098b91b0cefdf08569d4a1bce1302a836a3d72b182e7a92b21507f7",
+      "Game/LOD2/441_灯塔湾六月旅行挂历.glb": "61a54aa24795efd6374b7884001973f3bac69dc022a04c8845922287b7dcb0f0",
+      "Game/Collision/441_灯塔湾六月旅行挂历.glb": "0bd86d59a87285b4cd485d316d633579a07b5fa92584a73b6eec2f75260ed863",
+      "Review/Front/441_灯塔湾六月旅行挂历_正面.jpg": "8640f77e36828661720677e233a2e398e9200735aab6ee3e93fabd72ef35c932",
+      "Review/Back/441_灯塔湾六月旅行挂历_背面.jpg": "04c602950b33b68dff51690d49f8b80108444f4715978e5d260b18c543b77d85",
+      "Review/Levels/441_灯塔湾六月旅行挂历_精度对比.jpg": "451bbe972fca55e334ab56a0c61eab3aa85cf28300541c7e83b530af961ed995",
+      "Review/Measurements/441_灯塔湾六月旅行挂历_尺寸.jpg": "01abafbbec775bc36da59ba884cab2e1edaea6fbb9c13fc27c50d1421c92d4cc"
+    }
+  },
+  {
+    "id": 442,
+    "key": "HatAndSatchel",
+    "name": "三钩衣架与遮阳帽单肩包",
+    "description": "手缝帽檐带软褶和蝴蝶结，帆布包配金属调节扣、拉链与晴湾周末织唛，中钩留空。",
+    "size": [
+      0.74546,
+      0.18632,
+      0.7515
+    ],
+    "aabb": [
+      [
+        -0.3772,
+        -0.18632,
+        0.0
+      ],
+      [
+        0.36825,
+        0.0,
+        0.7515
+      ]
+    ],
+    "view": [
+      3.44,
+      -9.73,
+      2.08
+    ],
+    "parts": [
+      "WallRail",
+      "Hooks",
+      "SunHatBrim",
+      "SunHatCrown",
+      "HatRibbon",
+      "SatchelBody",
+      "MessengerFlap",
+      "WovenStrap"
+    ],
+    "colliders": 9,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5878944,
+        "vertices": 45623,
+        "triangles": 46310,
+        "primitives": 6,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 1348,
+        "aoMean": 0.72033,
+        "filtered": 0,
+        "minimum": [
+          -0.3772,
+          -0.18632,
+          0.0
+        ],
+        "maximum": [
+          0.36825,
+          0.0,
+          0.7515
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 2189128,
+        "vertices": 20936,
+        "triangles": 18642,
+        "primitives": 5,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 1027,
+        "aoMean": 0.71997,
+        "filtered": 0,
+        "minimum": [
+          -0.37719,
+          -0.18632,
+          0.0
+        ],
+        "maximum": [
+          0.36809,
+          0.0,
+          0.7515
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 373252,
+        "vertices": 7625,
+        "triangles": 6684,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.74355,
+        "filtered": 0,
+        "minimum": [
+          -0.37721,
+          -0.18584,
+          0.0
+        ],
+        "maximum": [
+          0.36728,
+          0.0,
+          0.7515
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "背板挂点靠 y=0，朝 −Y，安装孔距 0.582 m。钩座中心高出本件底部 0.706 m，推荐挂点离地 1.60–1.72 m，包底距地约 0.89–1.01 m。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "442_三钩衣架与遮阳帽单肩包",
+    "files": {
+      "Blender/442_三钩衣架与遮阳帽单肩包.blend": "1d91b1a77e7a4e152c8ef6eafa1d34fa2082c365345819ae6484bcfd41a3bff1",
+      "Game/LOD0/442_三钩衣架与遮阳帽单肩包.glb": "a219e998187434216424685bba50866245cc85ab271723e53839edca5fa6e9c0",
+      "Game/LOD1/442_三钩衣架与遮阳帽单肩包.glb": "46e39b4aef79301217ab257746c586b4e9cc045533e9f3943c58b69722e71b97",
+      "Game/LOD2/442_三钩衣架与遮阳帽单肩包.glb": "cba56179daf0f65302e2ee64f7eb9da7928c0f58d767c05120e7a120a92ead2a",
+      "Game/Collision/442_三钩衣架与遮阳帽单肩包.glb": "3fe339797c392de078cd667aa43038cfe12614f47396b3f9567bf3ef6c8bfde5",
+      "Review/Front/442_三钩衣架与遮阳帽单肩包_正面.jpg": "542c9dba0c371effdfea2c4ccd8bef62336380a25377b43afc969aac5e56c538",
+      "Review/Back/442_三钩衣架与遮阳帽单肩包_背面.jpg": "09c51ea8a1f9567b6f5da0cb4b35ee5b52e06b95620745c759006edd32b43abc",
+      "Review/Levels/442_三钩衣架与遮阳帽单肩包_精度对比.jpg": "033096a0b92ece30aa952e7b10a34b8503ea11d5613bb357bf1b9038b8cfe474",
+      "Review/Measurements/442_三钩衣架与遮阳帽单肩包_尺寸.jpg": "4d523fc0fc22e8c615b0a68c574bf91772db0fe0b6158626ad20640b5dc343dc"
+    }
+  },
+  {
+    "id": 443,
+    "key": "QingxiPlatter",
+    "name": "青汐窑白瓷水果长盘",
+    "description": "长盘带灰绿釉线和底足，红苹果、青苹果与桔子可单独拿起，果皮有晕色、斑点、萼片和叶脉。",
+    "size": [
+      0.3692,
+      0.2064,
+      0.10488
+    ],
+    "aabb": [
+      [
+        -0.1846,
+        -0.1032,
+        0.0
+      ],
+      [
+        0.1846,
+        0.1032,
+        0.10488
+      ]
+    ],
+    "view": [
+      3.25,
+      -8.66,
+      6.01
+    ],
+    "parts": [
+      "OvalPorcelain",
+      "FootRing",
+      "CrimsonApple",
+      "SunOrange",
+      "PinkApple",
+      "LeafOrange",
+      "GreenApple"
+    ],
+    "colliders": 10,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3646408,
+        "vertices": 29727,
+        "triangles": 37851,
+        "primitives": 5,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 919,
+        "aoMean": 0.77723,
+        "filtered": 0,
+        "minimum": [
+          -0.1846,
+          -0.1032,
+          0.0
+        ],
+        "maximum": [
+          0.1846,
+          0.1032,
+          0.10488
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1057384,
+        "vertices": 9524,
+        "triangles": 10586,
+        "primitives": 4,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 158,
+        "aoMean": 0.76907,
+        "filtered": 0,
+        "minimum": [
+          -0.1846,
+          -0.1032,
+          0.0
+        ],
+        "maximum": [
+          0.1846,
+          0.1032,
+          0.10486
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 221628,
+        "vertices": 4369,
+        "triangles": 4770,
+        "primitives": 4,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.75808,
+        "filtered": 0,
+        "minimum": [
+          -0.1846,
+          -0.1032,
+          0.0
+        ],
+        "maximum": [
+          0.1846,
+          0.1032,
+          0.10417
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "长边沿 X，足圈 z=0 落桌，白瓷盘身约 0.369×0.206 m，内底 z=0.014 m。五枚水果分组可单独取放。",
+    "pivots": {
+      "CrimsonApple": [
+        -0.088,
+        -0.024,
+        0.014
+      ],
+      "SunOrange": [
+        -0.003,
+        -0.032,
+        0.014
+      ],
+      "PinkApple": [
+        0.084,
+        -0.022,
+        0.014
+      ],
+      "LeafOrange": [
+        -0.048,
+        0.045,
+        0.014
+      ],
+      "GreenApple": [
+        0.036,
+        0.045,
+        0.014
+      ]
+    },
+    "category": "室内软装与生活细节",
+    "packed": 15,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "443_青汐窑白瓷水果长盘",
+    "files": {
+      "Blender/443_青汐窑白瓷水果长盘.blend": "217a3e97620aaabd0b5ee064e4d26fe60de577cc35966df2c187f71b68b9ba72",
+      "Game/LOD0/443_青汐窑白瓷水果长盘.glb": "bb62ded47985604bcf848f9a09306e21e743d718b111218a2a751efdb03bfd37",
+      "Game/LOD1/443_青汐窑白瓷水果长盘.glb": "9ffc85f5578bb6e758e0e9bd266b2a3b8ebe6800d41e6332d0a112cff5a092cc",
+      "Game/LOD2/443_青汐窑白瓷水果长盘.glb": "f6f53d138fd7184792350c621db422cb2ebd1cf61f857ce5909c762dfe6a2fc5",
+      "Game/Collision/443_青汐窑白瓷水果长盘.glb": "f09f23d80c14b0048c654c1ca291c5488a795d6a51913ec1673447a691a18caa",
+      "Review/Front/443_青汐窑白瓷水果长盘_正面.jpg": "0b026883199931112369c98a7c1661494f30a280815ff0760cc93d448079bd13",
+      "Review/Back/443_青汐窑白瓷水果长盘_背面.jpg": "a6d533da8379a0a8d3819bbec425a34e7e3bb9e507fe67a27eaeb9a711ac4b5a",
+      "Review/Levels/443_青汐窑白瓷水果长盘_精度对比.jpg": "1ce72cbe27269e72cfe61a5f8ac8de2a318cc14dca5cd8d34de207f2322803e0",
+      "Review/Measurements/443_青汐窑白瓷水果长盘_尺寸.jpg": "0cd4fc2fd6735199684f8bb2cda92e06eaa5aab6f67ca20c817aab4a254d978d"
+    }
+  },
+  {
+    "id": 444,
+    "key": "AfterRainUmbrellas",
+    "name": "沥水圆篓与三把雨伞",
+    "description": "交叉细钢线支撑独立接水盘，篓内立着木弯柄、直柄两把长伞，外钩挂一把带腕绳的折叠伞。",
+    "size": [
+      0.37481,
+      0.338,
+      0.83909
+    ],
+    "aabb": [
+      [
+        -0.22562,
+        -0.209,
+        0.0
+      ],
+      [
+        0.14918,
+        0.129,
+        0.83909
+      ]
+    ],
+    "view": [
+      5.23,
+      -9.23,
+      3.94
+    ],
+    "parts": [
+      "DripPan",
+      "Cage",
+      "WristHooks",
+      "WoodFerrule",
+      "BlueCanopy",
+      "WoodHandle",
+      "FoamFerrule",
+      "OrangeCanopy",
+      "StraightHandle",
+      "CompactFolds"
+    ],
+    "colliders": 7,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 7040796,
+        "vertices": 58682,
+        "triangles": 56770,
+        "primitives": 7,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 2511,
+        "aoMean": 0.68406,
+        "filtered": 0,
+        "minimum": [
+          -0.22562,
+          -0.209,
+          0.0
+        ],
+        "maximum": [
+          0.14918,
+          0.129,
+          0.83909
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 2865460,
+        "vertices": 29115,
+        "triangles": 24686,
+        "primitives": 7,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 1820,
+        "aoMean": 0.70215,
+        "filtered": 0,
+        "minimum": [
+          -0.22537,
+          -0.20872,
+          0.0
+        ],
+        "maximum": [
+          0.149,
+          0.129,
+          0.83885
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 705872,
+        "vertices": 15019,
+        "triangles": 13348,
+        "primitives": 7,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.70711,
+        "filtered": 0,
+        "minimum": [
+          -0.22529,
+          -0.20474,
+          0.0
+        ],
+        "maximum": [
+          0.14874,
+          0.129,
+          0.83904
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "底圈 z=0 放在入户硬地，筒身直径约 0.258 m，外侧朝 −Y 挂短伞。后方与墙面至少相距 0.18 m，木弯柄朝 −X，取长伞时需留出上方空间。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "444_沥水圆篓与三把雨伞",
+    "files": {
+      "Blender/444_沥水圆篓与三把雨伞.blend": "0d76a7cddbb54599e890a7bcf4beb2b098531df19af6540bf69cffc27c1cefc3",
+      "Game/LOD0/444_沥水圆篓与三把雨伞.glb": "2285b6e9f8798fe98191b4d146e0f5fa50d0b92be85933142fd59a332349de78",
+      "Game/LOD1/444_沥水圆篓与三把雨伞.glb": "f60c94cc0ab69594197a4367901f925db5d37ac5734e3ee7c5d3a5cdbea57d3f",
+      "Game/LOD2/444_沥水圆篓与三把雨伞.glb": "4dc8dac6459befa4d0ca951fb662d6baff5ad9c97bb13447b8bf5c9b55d98b63",
+      "Game/Collision/444_沥水圆篓与三把雨伞.glb": "542eb9602e460162e6a6efb4a05b5a843c85e087b55810c6ae303bc6d90d499b",
+      "Review/Front/444_沥水圆篓与三把雨伞_正面.jpg": "2be01bd09fdf663259dd977dfd0572c72a2b4c79e9b27e999c3120b6809cfafe",
+      "Review/Back/444_沥水圆篓与三把雨伞_背面.jpg": "2a2d1cf4f39f553ccce733b067faf165f3ce3aeeac44868b8678584edd243036",
+      "Review/Levels/444_沥水圆篓与三把雨伞_精度对比.jpg": "ffd52c68cd2dba98190047ae10524b7d69e622be1885b2c3b949d3cbc6a406ad",
+      "Review/Measurements/444_沥水圆篓与三把雨伞_尺寸.jpg": "b8f6aaaeb113e07bda44ab95bf355a796067fb70f307537dd1588cd34885cb20"
+    }
+  },
+  {
+    "id": 445,
+    "key": "BayQuartz",
+    "name": "晴湾步进石英挂钟",
+    "description": "三根指针逐层装配在同轴铆钉下，表盘带立体刻度和双圈读数，背面保留挂孔、校时轮和五号电池槽。",
+    "size": [
+      0.32,
+      0.04547,
+      0.32
+    ],
+    "aabb": [
+      [
+        -0.16,
+        -0.04547,
+        0.0
+      ],
+      [
+        0.16,
+        0.0,
+        0.32
+      ]
+    ],
+    "view": [
+      2.25,
+      -10.36,
+      1.81
+    ],
+    "parts": [
+      "RearMoulding",
+      "QuartzMovement",
+      "Battery",
+      "RolledBezel",
+      "Dial",
+      "Hour",
+      "Minute",
+      "Second",
+      "CentralRivet",
+      "ProtectiveLens"
+    ],
+    "colliders": 3,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 4609028,
+        "vertices": 34324,
+        "triangles": 34142,
+        "primitives": 7,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 1211,
+        "aoMean": 0.68705,
+        "filtered": 0,
+        "minimum": [
+          -0.16,
+          -0.04547,
+          0.0
+        ],
+        "maximum": [
+          0.16,
+          0.0,
+          0.32
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      },
+      {
+        "bytes": 2241672,
+        "vertices": 21612,
+        "triangles": 18184,
+        "primitives": 6,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 1121,
+        "aoMean": 0.68764,
+        "filtered": 0,
+        "minimum": [
+          -0.16,
+          -0.04533,
+          0.0
+        ],
+        "maximum": [
+          0.16,
+          0.0,
+          0.32
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      },
+      {
+        "bytes": 484760,
+        "vertices": 9206,
+        "triangles": 8272,
+        "primitives": 6,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.70612,
+        "filtered": 0,
+        "minimum": [
+          -0.16,
+          -0.04547,
+          0.0
+        ],
+        "maximum": [
+          0.16,
+          0.0,
+          0.32
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      }
+    ],
+    "dock": "背面软垫贴 y=0，表盘朝 −Y。直径约 0.32 m，挂孔中心距底边约 0.29 m。建议挂孔离地 1.85–2.05 m。显示 10:08:36，时分秒针均沿本地 Y 轴正向顺时针转动，步进动画另配。",
+    "pivots": {
+      "Hour": [
+        0.0,
+        -0.0325,
+        0.16
+      ],
+      "Minute": [
+        0.0,
+        -0.0345,
+        0.16
+      ],
+      "Second": [
+        0.0,
+        -0.0366,
+        0.16
+      ]
+    },
+    "category": "室内软装与生活细节",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "445_晴湾步进石英挂钟",
+    "files": {
+      "Blender/445_晴湾步进石英挂钟.blend": "f8814f66426f1610b610ffc67244d11f68bbe45c2c570faa7d908c4c53655350",
+      "Game/LOD0/445_晴湾步进石英挂钟.glb": "08c6d3c5eb44ab2b44101d49826d9dcebfc2169486268bf2169df6c44a12dcbc",
+      "Game/LOD1/445_晴湾步进石英挂钟.glb": "6323d5de18d978469bc14dd5016d32bc2a45aff37d2634934703695641b9fe84",
+      "Game/LOD2/445_晴湾步进石英挂钟.glb": "00d3f0a09745a792ce9cd394a17e72f5ced2694fabfdbcd1818686339c27b271",
+      "Game/Collision/445_晴湾步进石英挂钟.glb": "2edc08b04c899f62b4fa6428775f9d4fbdd3b9104805e3f7f05cb31d6054b3e9",
+      "Review/Front/445_晴湾步进石英挂钟_正面.jpg": "41a867e8c1b22e6d79680202a706e4c974d14fbe99f7fd78411767e45364dfad",
+      "Review/Back/445_晴湾步进石英挂钟_背面.jpg": "c21a3254d2ec4ef7a090c2f2bf7cd7af37d182078c531d4481d30bf6720ad763",
+      "Review/Levels/445_晴湾步进石英挂钟_精度对比.jpg": "21a696020774813290d4099b023b9e7861a946c62903ac5dfd2da845a3b2b14b",
+      "Review/Measurements/445_晴湾步进石英挂钟_尺寸.jpg": "917729f83814e73061c2bcbc0d850a95498ffbb92e9ede06c226d8b4838a93f1"
+    }
+  },
+  {
+    "id": 446,
+    "key": "QingwanDawn",
+    "name": "晴湾晓色三联画",
+    "description": "水墨远山和两条帆船连成一幅，分三扇装裱。画芯、压边、薄玻璃和背面挂耳分别可选。",
+    "size": [
+      1.504,
+      0.0385,
+      0.593
+    ],
+    "aabb": [
+      [
+        -0.752,
+        -0.0372,
+        0.0
+      ],
+      [
+        0.752,
+        0.0013,
+        0.593
+      ]
+    ],
+    "view": [
+      3.924,
+      -10.52,
+      2.179
+    ],
+    "parts": [
+      "MitredRails0",
+      "RicePaper0",
+      "SheetGlass0",
+      "HangingTabs0",
+      "MitredRails1",
+      "RicePaper1",
+      "SheetGlass1",
+      "HangingTabs1",
+      "MitredRails2",
+      "RicePaper2",
+      "SheetGlass2",
+      "HangingTabs2"
+    ],
+    "colliders": 3,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 3410316,
+        "vertices": 11961,
+        "triangles": 10266,
+        "primitives": 6,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 867,
+        "aoMean": 0.63855,
+        "filtered": 0,
+        "minimum": [
+          -0.752,
+          -0.0372,
+          0.0
+        ],
+        "maximum": [
+          0.752,
+          0.0013,
+          0.593
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      },
+      {
+        "bytes": 1045732,
+        "vertices": 4151,
+        "triangles": 2682,
+        "primitives": 5,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 432,
+        "aoMean": 0.65441,
+        "filtered": 0,
+        "minimum": [
+          -0.752,
+          -0.0372,
+          0.0
+        ],
+        "maximum": [
+          0.752,
+          0.0,
+          0.593
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      },
+      {
+        "bytes": 236160,
+        "vertices": 1956,
+        "triangles": 1050,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.67584,
+        "filtered": 0,
+        "minimum": [
+          -0.752,
+          -0.0372,
+          0.0
+        ],
+        "maximum": [
+          0.752,
+          0.0,
+          0.593
+        ],
+        "printCount": 3,
+        "offset": -0.0
+      }
+    ],
+    "dock": "三联平挂，总宽约 1.50 m。背挂片贴墙，起居室可从高 1.32 m 起挂。画芯按左中右分组。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "446_晴湾晓色三联画",
+    "files": {
+      "Blender/446_晴湾晓色三联画.blend": "626b32e06016ffafe2788216d6dddb489285aba14f3386f88544eed9d4e611a0",
+      "Game/LOD0/446_晴湾晓色三联画.glb": "a0df64c82e3c1728f3b3a22e4fbed50b7e44d400b0b23f6763a09e496f7b63b6",
+      "Game/LOD1/446_晴湾晓色三联画.glb": "e982c3419b2654a8063841d3c7b6e0cc0fc1a42aada77ad0266780de7f335ee8",
+      "Game/LOD2/446_晴湾晓色三联画.glb": "e6d436bf03f0ce328b5cb496b3e891da52c10b7e3510bea4d8551d3c960323ad",
+      "Game/Collision/446_晴湾晓色三联画.glb": "228cb3c769d2e87d10faef57b59b7219d312fa5eecac5a39bbd84da2dbc2d59f",
+      "Review/Front/446_晴湾晓色三联画_正面.jpg": "a59965ee6b7e4b998d8d23d238ec105d3dac8bf90f579d818ab387fab8258cf6",
+      "Review/Back/446_晴湾晓色三联画_背面.jpg": "b07446a60f50a88b3d74144188e21c02598bc544a23f0c3cef92f88b71d87e24",
+      "Review/Levels/446_晴湾晓色三联画_精度对比.jpg": "c97c418d0e84e003052dbca9fa6b87abbe040f17a1f57ea216f5a6ba289e47eb",
+      "Review/Measurements/446_晴湾晓色三联画_尺寸.jpg": "a73a8e12f0d4dd6a7289c0e1f3f3cd0ed39f18bdea648ebd51cce93c2cceba80"
+    }
+  },
+  {
+    "id": 447,
+    "key": "WavesOfJuly",
+    "name": "逐浪轮渡纪念海报",
+    "description": "原创的夏季南港渡轮、海面、云团与港口剪影，厚纸卡装在浅木窄框里。",
+    "size": [
+      0.49,
+      0.0385,
+      0.668
+    ],
+    "aabb": [
+      [
+        -0.245,
+        -0.0372,
+        0.0
+      ],
+      [
+        0.245,
+        0.0013,
+        0.668
+      ]
+    ],
+    "view": [
+      5.3,
+      -11.7,
+      3.81
+    ],
+    "parts": [
+      "MitredRails4",
+      "RicePaper4",
+      "SheetGlass4",
+      "HangingTabs4"
+    ],
+    "colliders": 1,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 1690320,
+        "vertices": 4007,
+        "triangles": 3422,
+        "primitives": 6,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 288,
+        "aoMean": 0.65458,
+        "filtered": 0,
+        "minimum": [
+          -0.245,
+          -0.0372,
+          0.0
+        ],
+        "maximum": [
+          0.245,
+          0.0013,
+          0.668
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 498512,
+        "vertices": 1399,
+        "triangles": 894,
+        "primitives": 5,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 144,
+        "aoMean": 0.69814,
+        "filtered": 0,
+        "minimum": [
+          -0.245,
+          -0.0372,
+          0.0
+        ],
+        "maximum": [
+          0.245,
+          0.0,
+          0.668
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 85524,
+        "vertices": 652,
+        "triangles": 350,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.71131,
+        "filtered": 0,
+        "minimum": [
+          -0.245,
+          -0.0372,
+          0.0
+        ],
+        "maximum": [
+          0.245,
+          0.0,
+          0.668
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "宽约 0.49 m，高约 0.67 m，背面与挂片贴墙 Y=0，建议画心高 1.60 m。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "447_逐浪轮渡纪念海报",
+    "files": {
+      "Blender/447_逐浪轮渡纪念海报.blend": "e6f388e6accea209324a6c6d8551f1c591ba51e625a5dd034ce7d4d9c43db1ca",
+      "Game/LOD0/447_逐浪轮渡纪念海报.glb": "cc3127f279c90d35d46b15da7616880c6e85b3d53fa6c8ae4af5fc52e8efced2",
+      "Game/LOD1/447_逐浪轮渡纪念海报.glb": "9da31394d71d57bce53397478125bcfac85bb907b9923b3acdd45c8b9367bb4e",
+      "Game/LOD2/447_逐浪轮渡纪念海报.glb": "7164c7b3a0957dbe688a0fc5a2f608d649a4d239700addbdff513ae72c730f16",
+      "Game/Collision/447_逐浪轮渡纪念海报.glb": "7fd9dacae7877414cf5a1c8bc04e216037215360a7ab2f78830df4d32f45c2d9",
+      "Review/Front/447_逐浪轮渡纪念海报_正面.jpg": "91bffe5e17a8a04041f1ddd4c669d7573f3bdf80c94b78b7011b21f7b15d6500",
+      "Review/Back/447_逐浪轮渡纪念海报_背面.jpg": "2730a1c0abe1eb0aca7e2b8390200acb63d35402363f931e346a6f3303ed60e7",
+      "Review/Levels/447_逐浪轮渡纪念海报_精度对比.jpg": "09c63cbb081240db2b649737b81e55cbacca4f76c839982983b6428dea838701",
+      "Review/Measurements/447_逐浪轮渡纪念海报_尺寸.jpg": "b8a11a7e08e0a2038b50b1d73cd820ddb5b302880fef24d418f32998915c601f"
+    }
+  },
+  {
+    "id": 448,
+    "key": "GiraffeChart",
+    "name": "长颈鹿成长尺",
+    "description": "布尺悬挂在两根木轴之间，釉色小标记夹在刻度旁，量取厘米间距按模型实长绘制。",
+    "size": [
+      0.284,
+      0.03249,
+      1.37106
+    ],
+    "aabb": [
+      [
+        -0.142,
+        -0.03024,
+        0.0
+      ],
+      [
+        0.142,
+        0.00224,
+        1.37106
+      ]
+    ],
+    "view": [
+      4.9,
+      -10.0,
+      2.5
+    ],
+    "parts": [
+      "FabricScale",
+      "TurnedWood",
+      "WovenCord",
+      "GrowthMarkers"
+    ],
+    "colliders": 1,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 1909092,
+        "vertices": 4362,
+        "triangles": 4122,
+        "primitives": 5,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 191,
+        "aoMean": 0.71114,
+        "filtered": 0,
+        "minimum": [
+          -0.142,
+          -0.03024,
+          0.0
+        ],
+        "maximum": [
+          0.142,
+          0.00224,
+          1.37106
+        ],
+        "printCount": 1,
+        "offset": 0.001
+      },
+      {
+        "bytes": 553532,
+        "vertices": 1739,
+        "triangles": 1382,
+        "primitives": 5,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 124,
+        "aoMean": 0.7682,
+        "filtered": 0,
+        "minimum": [
+          -0.142,
+          -0.03,
+          0.0
+        ],
+        "maximum": [
+          0.142,
+          0.002,
+          1.37107
+        ],
+        "printCount": 1,
+        "offset": 0.001
+      },
+      {
+        "bytes": 81168,
+        "vertices": 1034,
+        "triangles": 766,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.78101,
+        "filtered": 0,
+        "minimum": [
+          -0.142,
+          -0.03041,
+          0.0
+        ],
+        "maximum": [
+          0.142,
+          0.00241,
+          1.37108
+        ],
+        "printCount": 1,
+        "offset": 0.001
+      }
+    ],
+    "dock": "下轴中心对应 40 cm。挂好后 40 刻度应落在地面以上 0.40 m，刻线按真实厘米间隔。背面贴墙。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 15,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "448_长颈鹿成长尺",
+    "files": {
+      "Blender/448_长颈鹿成长尺.blend": "0467e937f241d5d060f92e5dfe82448c2a6ce1e89cd6d642b1e0dd046c3506fb",
+      "Game/LOD0/448_长颈鹿成长尺.glb": "e64b67b4fc576e406c4a1c9d9b3869b8a0522a982594f4faacd308cf5a380ff2",
+      "Game/LOD1/448_长颈鹿成长尺.glb": "dfb17b06edcc15ef7d16feeef251f337ce2ac27f9fae983fba88e61e3c0b5f7b",
+      "Game/LOD2/448_长颈鹿成长尺.glb": "1f56de657b66db04dc6d078a3b472a38513d2aeeae3ca0099fc1d3e9027038b4",
+      "Game/Collision/448_长颈鹿成长尺.glb": "cf963c8328a11cbfa9821fec2fdfa1693502ceb3cf29a4205110d966c22a495e",
+      "Review/Front/448_长颈鹿成长尺_正面.jpg": "786d75e036b355f8c71d9d53dfdcf0dfd59df5235cd43244a2c722a970b31a73",
+      "Review/Back/448_长颈鹿成长尺_背面.jpg": "4ada786ed1e618ec34fb7eeba80276318469637ef96d937cec8168ca39147ce8",
+      "Review/Levels/448_长颈鹿成长尺_精度对比.jpg": "64fc1d54009626e4e81465f15a3d22ca2d47f642b1530add0582decd7de5d99b",
+      "Review/Measurements/448_长颈鹿成长尺_尺寸.jpg": "848f32055232afa9fffc65c541f5f80d9b5491e5061126990d43c47e999e0c8c"
+    }
+  },
+  {
+    "id": 449,
+    "key": "ReedGlow",
+    "name": "双层竹编吊灯",
+    "description": "交错的双向篾条围住内灯罩，灯口、编织电线和吸顶盖分件。灯芯带自发光材质。",
+    "size": [
+      0.45421,
+      0.4543,
+      0.80664
+    ],
+    "aabb": [
+      [
+        -0.2272,
+        -0.22715,
+        0.0
+      ],
+      [
+        0.22701,
+        0.22715,
+        0.80664
+      ]
+    ],
+    "view": [
+      4,
+      -9,
+      -2.51
+    ],
+    "parts": [
+      "Canopy",
+      "BraidedCord",
+      "LampHolder",
+      "GlassBulb",
+      "WillowBands",
+      "Interlace",
+      "InnerLantern"
+    ],
+    "colliders": 2,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5555904,
+        "vertices": 39629,
+        "triangles": 36076,
+        "primitives": 44,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 873,
+        "aoMean": 0.8047,
+        "filtered": 0,
+        "minimum": [
+          -0.2272,
+          -0.22715,
+          0.0
+        ],
+        "maximum": [
+          0.22701,
+          0.22715,
+          0.80664
+        ],
+        "printCount": 0,
+        "offset": -0.003362
+      },
+      {
+        "bytes": 1600716,
+        "vertices": 13715,
+        "triangles": 12464,
+        "primitives": 37,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 236,
+        "aoMean": 0.81925,
+        "filtered": 0,
+        "minimum": [
+          -0.2272,
+          -0.22677,
+          0.0
+        ],
+        "maximum": [
+          0.2272,
+          0.22677,
+          0.80608
+        ],
+        "printCount": 0,
+        "offset": -0.003921
+      },
+      {
+        "bytes": 314584,
+        "vertices": 6481,
+        "triangles": 6298,
+        "primitives": 5,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.79875,
+        "filtered": 0,
+        "minimum": [
+          -0.2272,
+          -0.22704,
+          0.0
+        ],
+        "maximum": [
+          0.22659,
+          0.22704,
+          0.80648
+        ],
+        "printCount": 0,
+        "offset": -0.003521
+      }
+    ],
+    "dock": "顶盖贴天花板，灯罩最低点由总高反推。推荐悬在餐桌中心，照明灯光另行配置。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 18,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "449_双层竹编吊灯",
+    "files": {
+      "Blender/449_双层竹编吊灯.blend": "3f5e024901ddd091f41f87e3b23b456b5d6177819ee9f9a4908e1f300b236c09",
+      "Game/LOD0/449_双层竹编吊灯.glb": "991e96ba026b6c7cb4dad95ca71a5003f899e8a38d743aee39de9c3fbb8eb893",
+      "Game/LOD1/449_双层竹编吊灯.glb": "fb1d2702fc72511e1e79e5f10dc37637ffbc72978ff70a31fd7c5afd1ce26980",
+      "Game/LOD2/449_双层竹编吊灯.glb": "49b949ab4fc822c64073fa8532004626f6775e6341425b7f74294013c5143a61",
+      "Game/Collision/449_双层竹编吊灯.glb": "65d9f00a79a4ff6529ac73c116cfb1759d9454f217342634b5dbfb7f9303b7e6",
+      "Review/Front/449_双层竹编吊灯_正面.jpg": "b441596305024cc4ce5cf532647c286696282c62c4efb48e98db2ef803a993ff",
+      "Review/Back/449_双层竹编吊灯_背面.jpg": "b7ed99f6144744b84f49340350c89808fa79b2729f9335f1f635694306c37c52",
+      "Review/Levels/449_双层竹编吊灯_精度对比.jpg": "4208f7272120be9d95b8d8e26058c220d73a81cd2d857ad780423e307fc2c3e8",
+      "Review/Measurements/449_双层竹编吊灯_尺寸.jpg": "3612681b61efa38f4e8f8fd08af6c7a2ea57a946a7fe2bb1cfd8ffdb67388ada"
+    }
+  },
+  {
+    "id": 450,
+    "key": "SeawindRug",
+    "name": "海纹流苏地毯",
+    "description": "菱纹、放射花瓣和海浪章织在米色毯面中间，两端布置双股打结流苏。",
+    "size": [
+      1.20086,
+      1.76443,
+      0.00862
+    ],
+    "aabb": [
+      [
+        -0.60043,
+        -0.88222,
+        0.0
+      ],
+      [
+        0.60043,
+        0.88222,
+        0.00862
+      ]
+    ],
+    "view": [
+      3.23,
+      -9.64,
+      11.83
+    ],
+    "parts": [
+      "WovenBase",
+      "BoundEdge",
+      "WarpAndWeft",
+      "WoolStitches"
+    ],
+    "colliders": 1,
+    "proxy": "manual",
+    "levels": [
+      {
+        "bytes": 5642920,
+        "vertices": 57851,
+        "triangles": 42614,
+        "primitives": 2,
+        "occlusionWidth": 2048,
+        "aoSamples": 30,
+        "charts": 3422,
+        "aoMean": 0.6348,
+        "filtered": 0,
+        "minimum": [
+          -0.60043,
+          -0.88222,
+          0.0
+        ],
+        "maximum": [
+          0.60043,
+          0.88222,
+          0.00862
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      },
+      {
+        "bytes": 957584,
+        "vertices": 6837,
+        "triangles": 5142,
+        "primitives": 2,
+        "occlusionWidth": 1024,
+        "aoSamples": 16,
+        "charts": 730,
+        "aoMean": 0.79388,
+        "filtered": 0,
+        "minimum": [
+          -0.60007,
+          -0.88232,
+          0.0
+        ],
+        "maximum": [
+          0.60007,
+          0.88232,
+          0.00945
+        ],
+        "printCount": 1,
+        "offset": 0.000833
+      },
+      {
+        "bytes": 86912,
+        "vertices": 300,
+        "triangles": 246,
+        "primitives": 2,
+        "occlusionWidth": 0,
+        "aoSamples": 0,
+        "charts": 0,
+        "aoMean": 0.69073,
+        "filtered": 0,
+        "minimum": [
+          -0.60018,
+          -0.84518,
+          0.0
+        ],
+        "maximum": [
+          0.60018,
+          0.84518,
+          0.00862
+        ],
+        "printCount": 1,
+        "offset": -0.0
+      }
+    ],
+    "dock": "地面 Z=0，短边 1.2 m，中心平毯厚约 5.2 mm。两侧是包边和流苏，摆入茶几时按支脚位置调整。",
+    "pivots": {},
+    "category": "室内软装与生活细节",
+    "packed": 6,
+    "units": "m",
+    "license": "CC BY 4.0",
+    "file": "450_海纹流苏地毯",
+    "files": {
+      "Blender/450_海纹流苏地毯.blend": "bcf43fff3209317afcb472b014ffe5741a3c8ebe35fccd66044c67712c767631",
+      "Game/LOD0/450_海纹流苏地毯.glb": "affc1cb81cca51bf72c760bad1a1608ffc93068e3b8b3b24c8f05fa30b40185f",
+      "Game/LOD1/450_海纹流苏地毯.glb": "1f2199e8ce9a4048bd555dca21a35f6f31d4f8398813477a8b391955a96cac5f",
+      "Game/LOD2/450_海纹流苏地毯.glb": "f295ed9a9bab6051a247db029fe7cde56e7ca2c54ed33fad2c671cae414ef178",
+      "Game/Collision/450_海纹流苏地毯.glb": "363153c35cfaf6abe5f6106709163e69c18ba017d7ff46fe77c8499c26cabf6f",
+      "Review/Front/450_海纹流苏地毯_正面.jpg": "eed97371eeb21fd1ff5afead058042a85b7b4c236f672c33ed51e507c5475f5c",
+      "Review/Back/450_海纹流苏地毯_背面.jpg": "404d2ab7193927f55281a49ffcd58f7215c47efe460c152cc50168512051f43a",
+      "Review/Levels/450_海纹流苏地毯_精度对比.jpg": "53ecea7c1395db353163e9bf691c7b2452fb9b7dbfd6c884568627d92b55adaa",
+      "Review/Measurements/450_海纹流苏地毯_尺寸.jpg": "317e0c787692023da7e2343367885b2f66aa2950f55117ad1b554bfa734e2648"
+    }
+  }
+]

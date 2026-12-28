@@ -8,6 +8,23 @@
 | :--: | :--: | :--: | :--: |
 | [![326 潮汐蓝布艺双人床](Review/Front/326_潮汐蓝布艺双人床_正面.jpg)](Review/Front/326_潮汐蓝布艺双人床_正面.jpg)<br>**326 潮汐蓝布艺双人床**<br>[BayLinenBed](Game/LOD0/326_潮汐蓝布艺双人床.glb) | [![301 连体陶瓷坐便器](Review/Front/301_连体陶瓷坐便器_正面.jpg)](Review/Front/301_连体陶瓷坐便器_正面.jpg)<br>**301 连体陶瓷坐便器**<br>[GlazeToilet](Game/LOD0/301_连体陶瓷坐便器.glb) | [![351 双槽厨盆地柜](Review/Front/351_双槽厨盆地柜_正面.jpg)](Review/Front/351_双槽厨盆地柜_正面.jpg)<br>**351 双槽厨盆地柜**<br>[ShuangwanSink](Game/LOD0/351_双槽厨盆地柜.glb) | [![376 晴境 55 英寸电视](Review/Front/376_晴境%2055%20英寸电视_正面.jpg)](Review/Front/376_晴境%2055%20英寸电视_正面.jpg)<br>**376 晴境 55 英寸电视**<br>[Skyline55](Game/LOD0/376_晴境%2055%20英寸电视.glb) |
 
+## 模型总装与制作清单
+
+[海棠里六层住宅](https://github.com/mathway18/Qingwan-City-Assets/releases/download/haitang-v1.0.0/30_Haitang.zip)　 /　 [海风路、游戏厅和轮渡候船廊](https://github.com/mathway18/Qingwan-City-Assets/releases/download/haitang-v1.0.0/33_Haifeng.zip)　 /　 [五个包及验证说明](https://github.com/mathway18/Qingwan-City-Assets/releases/tag/haitang-v1.0.0)
+
+| 模型 | Blender 装配 | 使用方式 |
+|:---|:---|:---|
+| 海棠里 6 号楼 2 单元 | 12 户，150 个链接库，1,024 个集合实例 | 整包解压，按楼层、门牌、房间选择。含户型尺寸与家具开合检查 |
+| 海风路至南港浮台 | 138 个链接库，646 个集合实例 | 住宅、骑楼和滨水模块均有独立原点。主线路径约 174.56 m |
+| 浪花游戏厅 | 6 个链接库，8 个集合实例 | 七台设备取自 071–075，室内结构独立 |
+| 南港轮渡候船廊 | 3 个链接库，5 个集合实例 | 199 连接三组 010 与一件 025 |
+
+两个场景包各自完整。解压后请保留同级文件夹，避免源件相对路径失效。近景装配建议按区域隔离编辑，Game 内的轻量 GLB 用于核对布局。门、灯、电梯、车辆和潮位为静态姿态。
+
+[全城制作总表 Excel](data/Planning/晴湾市全城资产制作总表.xlsx)　 /　 [清单 CSV](data/Planning/全城制作清单.csv)　 /　 [工序](data/Planning/系统制作顺序.csv)　 /　 [场景验收](data/Planning/场景组验收表.csv)　 /　 [打包下载](https://github.com/mathway18/Qingwan-City-Assets/releases/download/haitang-v1.0.0/34_CityPlan.zip)
+
+清单覆盖 38 个系统、279 个场景组、3,192 条记录和 18 条走查路线。其中 320 件对应已制作的独立模型，其他记录用于规划和检查。模型包、图像和装配资料遵循文末的署名条款。
+
 ## 都市资产第二批
 
 | [![103 云帆十字口核心](Review/Front/103_云帆十字口核心_正面.jpg)](Review/Front/103_云帆十字口核心_正面.jpg)<br>**103 云帆十字口核心**<br>[SailCrossroads](Game/LOD0/103_SailCrossroads.glb) | [![130 盐埠街转角骑楼](Review/Front/130_盐埠街转角骑楼_正面.jpg)](Review/Front/130_盐埠街转角骑楼_正面.jpg)<br>**130 盐埠街转角骑楼**<br>[ChunfengCorner](Game/LOD0/130_ChunfengCorner.glb) | [![172 海风路有轨电车低站台](Review/Front/172_海风路有轨电车低站台_正面.jpg)](Review/Front/172_海风路有轨电车低站台_正面.jpg)<br>**172 海风路有轨电车低站台**<br>[HaifengTramStop](Game/LOD0/172_HaifengTramStop.glb) | [![181 荔影三角梅花廊](Review/Front/181_荔影三角梅花廊_正面.jpg)](Review/Front/181_荔影三角梅花廊_正面.jpg)<br>**181 荔影三角梅花廊**<br>[BougainvilleaWalk](Game/LOD0/181_BougainvilleaWalk.glb) |
@@ -32,6 +49,13 @@
 | [![432 壁挂厨具横杆](Review/Front/432_壁挂厨具横杆_正面.jpg)](Review/Front/432_壁挂厨具横杆_正面.jpg)<br>**432 壁挂厨具横杆**<br>[LadleBar](Game/LOD0/432_壁挂厨具横杆.glb) | [![436 海潮书立与小说手账](Review/Front/436_海潮书立与小说手账_正面.jpg)](Review/Front/436_海潮书立与小说手账_正面.jpg)<br>**436 海潮书立与小说手账**<br>[TideBookends](Game/LOD0/436_海潮书立与小说手账.glb) | [![439 灯塔湾八月合影](Review/Front/439_灯塔湾八月合影_正面.jpg)](Review/Front/439_灯塔湾八月合影_正面.jpg)<br>**439 灯塔湾八月合影**<br>[AugustFrame](Game/LOD0/439_灯塔湾八月合影.glb) | [![442 三钩衣架与遮阳帽单肩包](Review/Front/442_三钩衣架与遮阳帽单肩包_正面.jpg)](Review/Front/442_三钩衣架与遮阳帽单肩包_正面.jpg)<br>**442 三钩衣架与遮阳帽单肩包**<br>[HatAndSatchel](Game/LOD0/442_三钩衣架与遮阳帽单肩包.glb) |
 | :--: | :--: | :--: | :--: |
 | [![445 晴湾步进石英挂钟](Review/Front/445_晴湾步进石英挂钟_正面.jpg)](Review/Front/445_晴湾步进石英挂钟_正面.jpg)<br>**445 晴湾步进石英挂钟**<br>[BayQuartz](Game/LOD0/445_晴湾步进石英挂钟.glb) | [![446 晴湾晓色三联画](Review/Front/446_晴湾晓色三联画_正面.jpg)](Review/Front/446_晴湾晓色三联画_正面.jpg)<br>**446 晴湾晓色三联画**<br>[QingwanDawn](Game/LOD0/446_晴湾晓色三联画.glb) | [![449 双层竹编吊灯](Review/Front/449_双层竹编吊灯_正面.jpg)](Review/Front/449_双层竹编吊灯_正面.jpg)<br>**449 双层竹编吊灯**<br>[ReedGlow](Game/LOD0/449_双层竹编吊灯.glb) | [![450 海纹流苏地毯](Review/Front/450_海纹流苏地毯_正面.jpg)](Review/Front/450_海纹流苏地毯_正面.jpg)<br>**450 海纹流苏地毯**<br>[SeawindRug](Game/LOD0/450_海纹流苏地毯.glb) |
+
+| 编号 | 图册 | 件数 | 完整包 |
+|:---|:---|---:|:---|
+| 431–440 | [转角与居家陈设](gallery/31_Interiors.md) | 10 | [下载 ZIP　107.9 MiB](https://github.com/mathway18/Qingwan-City-Assets/releases/download/haitang-v1.0.0/31_Interiors.zip) |
+| 441–450 | [室内软装与生活细节](gallery/32_Accents.md) | 10 | [下载 ZIP　107.6 MiB](https://github.com/mathway18/Qingwan-City-Assets/releases/download/haitang-v1.0.0/32_Accents.zip) |
+
+[导入说明](docs/Interiors.md)　 /　 [尺寸与安装](data/Interiors.csv)　 /　 [JSON](data/Interiors.json)　 /　 [SHA-256](data/Interiors-SHA256SUMS.txt)　 /　 [发布页](https://github.com/mathway18/Qingwan-City-Assets/releases/tag/haitang-v1.0.0)
 
 ## 住宅单件库
 
